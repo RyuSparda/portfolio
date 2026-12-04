@@ -399,7 +399,7 @@ const T = {
     about: 'Я делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом.',
     tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
     m1v: '−35%', m1l: 'обращений в техподдержку интранет-портала S7 после упрощения логики интерфейса',
-    m2v: '×5', m2l: 'рост прибыли Movavi Video Suite и 1-е место в компании по прибыли с допродаж за 2 года',
+    m2v: '×5', m2l: 'рост прибыли Movavi Video Suite и 1‑е место в компании по прибыли с допродаж за 2 года',
     ctaLabel: 'Связаться', ctaTg: 'Написать в Telegram', contactHref: 'https://t.me/RyuSparda', contactHandle: '@RyuSparda ↗', ctaCv: 'Скачать резюме',
     casesTitle: 'Избранные\nкейсы',
     casesNote: 'Четыре проекта из разных индустрий. Открой карточку — внутри задача, решение и результат в цифрах.',
@@ -420,7 +420,7 @@ const T = {
     about: 'I make overloaded products feel clear. 10 years in B2C and B2B, from multimedia products to intranet portals and SIEM. Every task goes from research to release, and every decision is backed by metrics, not personal taste.',
     tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
     m1v: '−35%', m1l: 'support requests on the S7 intranet portal after simplifying its interaction logic',
-    m2v: '×5', m2l: 'profit growth for Movavi Video Suite and #1 in the company for upsell profit within 2 years',
+    m2v: '×5', m2l: 'profit growth for Movavi Video Suite and #1 in the company for upsell profit within 2 years',
     ctaLabel: 'Get in touch', ctaTg: 'Send an email', contactHref: 'mailto:sparda6@gmail.com', contactHandle: 'sparda6@gmail.com ↗', ctaCv: 'Download CV',
     casesTitle: 'Selected\ncases',
     casesNote: 'Four projects from four different industries. Open a card to see the problem, the solution and the measurable results.',
@@ -791,6 +791,13 @@ class Component extends DCLogic {
 
   componentDidMount() {
     initMetrika();
+    // Всегда открываем сайт на первом экране: без восстановления прокрутки и якоря из адреса
+    try {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      const toTop = () => window.scrollTo(0, 0);
+      toTop(); requestAnimationFrame(toTop); setTimeout(toTop, 300); window.addEventListener('load', toTop, { once: true });
+    } catch (e) {}
     const lang = this.props.defaultLang && this.props.defaultLang !== 'auto' ? this.props.defaultLang : detectLang();
     this.setState({ lang, wide: window.innerWidth >= 720, vw: window.innerWidth, cw: document.documentElement.clientWidth });
     document.documentElement.lang = lang;
@@ -964,7 +971,7 @@ class Component extends DCLogic {
       colCount, cols: Array.from({ length: colCount }, (_, i) => i),
       goalTg: () => ymGoal('telegram_click'), goalCv: () => ymGoal('cv_download'),
       ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * .04)); const gap = Math.min(24, Math.max(16, cw * .02)); const inner = Math.min(cw, 1440) - pad * 2; const cc = this.casesCols(cw); const wide = cc > 1;
-        return { contactMt: wide ? 32 : 0, contactCols: cc === 2 ? 'repeat(2,minmax(0,1fr))' : 'repeat(' + cc + ',minmax(0,1fr))', contactSpan: wide ? (cc === 3 ? '1 / span 1' : '1 / span 1') : '1 / -1', contactTextCol: wide ? (cc === 3 ? '2' : '2') : '1 / -1', contactBtnPb: cc === 3 ? 'calc(clamp(24px,3vw,40px) + 5px)' : 'clamp(24px,3vw,40px)', contactTgOrder: cc === 2 ? -1 : 0, contactTextLeft: cc === 2, contactTextRight: cc !== 2, contactBtnCols: (cc === 3 || (cc === 1 && cw >= 560)) ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)', contactBtnCol: wide ? (cc === 3 ? '2 / span 2' : '2') : '1 / -1', contactH2: lang === 'ru' && cc === 3 ? Math.min(66, Math.min(68, Math.max(32, cw * .045))) + 'px' : 'clamp(32px,4.5vw,68px)', contactBtnBt: wide ? '0' : '1px solid rgba(255,255,255,.14)', contactTitleJc: 'flex-start', contactLabelMb: '0', contactTitleRow: 'auto', contactBtnPt: cc === 2 ? '0' : 'clamp(24px,3vw,40px)', contactTitleRow: cc === 2 ? 'span 2' : 'auto', contactBl: wide ? '1px solid rgba(255,255,255,.14)' : '0', contactBt: wide ? '0' : '1px solid rgba(255,255,255,.14)' }; })(),
+        return { contactMt: wide ? 32 : 0, contactCols: cc === 2 ? 'repeat(2,minmax(0,1fr))' : 'repeat(' + cc + ',minmax(0,1fr))', contactSpan: wide ? (cc === 3 ? '1 / span 1' : '1 / span 1') : '1 / -1', contactTextCol: wide ? (cc === 3 ? '2' : '2') : '1 / -1', contactBtnPb: cc === 3 ? 'calc(clamp(24px,3vw,40px) + 5px)' : 'clamp(24px,3vw,40px)', contactTgOrder: cc === 2 ? -1 : 0, contactTextLeft: cc === 2, contactTextRight: cc !== 2, contactBtnCols: cc === 3 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)', contactBtnCol: wide ? (cc === 3 ? '2 / span 2' : '2') : '1 / -1', contactH2: lang === 'ru' && cc === 3 ? Math.min(66, Math.min(68, Math.max(32, cw * .045))) + 'px' : 'clamp(32px,4.5vw,68px)', contactBtnBt: '0', contactTitleJc: 'flex-start', contactLabelMb: '0', contactTitleRow: 'auto', contactBtnPt: cc === 2 ? '0' : 'clamp(24px,3vw,40px)', contactTitleRow: cc === 2 ? 'span 2' : 'auto', contactBl: wide ? '1px solid rgba(255,255,255,.14)' : '0', contactBt: wide ? '0' : '1px solid rgba(255,255,255,.14)' }; })(),
       ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * 0.04)); const inner = Math.min(cw, 1440); const colW = (inner - pad * 2) / colCount; return { colW, gridX: (cw - inner) / 2 + pad }; })(),
       isRu: lang === 'ru', isEn: lang === 'en',
       ruBg: lang === 'ru' ? red : 'transparent', ruFg: lang === 'ru' ? ink : fg,
@@ -975,15 +982,15 @@ class Component extends DCLogic {
       next: () => this.goCase(CASE_ORDER[(pos + 1) % CASE_ORDER.length]),
       prev: () => this.goCase(CASE_ORDER[Math.max(0, pos - 1)]),
       navWrap: /wrap/i.test(this.state.navMode || '') ? 'wrap' : 'nowrap', navBtnsW: /wrap/i.test(this.state.navMode || '') ? '100%' : 'auto', navBtnFlex: /wrap/i.test(this.state.navMode || '') ? '1 1 0' : 'none', prevLabel: /short/i.test(this.state.navMode || '') ? t.prev.replace(/\s*(кейс|case)$/i, '') : t.prev, nextLabel: /short/i.test(this.state.navMode || '') ? t.next.replace(/\s*(кейс|case)$/i, '') : t.next,
-      aboutText: lang === 'ru' ? String(t.about).replace(/лет[\s\u00A0]+в[\s\u00A0]+B2C/, cwS >= 1280 ? 'лет\nв\u00A0B2C' : 'лет в\u00A0B2C') : t.about,
+      aboutText: lang === 'ru' ? String(t.about).replace(/лет[\s\u00A0]+в[\s\u00A0]+B2C/, 'лет в\u00A0B2C') : t.about,
       cvHref: (window.__resources && window.__resources[lang === 'ru' ? 'cv_ru' : 'cv_en']) || t.cvUrl,
       hasPrev: pos > 0, casesView: CASE_ORDER.map(k => cases[k]),
       casesRef: this.casesRef, onCasesScroll: this.casesCheck,
       casesPrev: () => this.casesGo(-1), casesNext: () => this.casesGo(1),
       casesPrevLabel: lang === 'ru' ? 'Предыдущие кейсы' : 'Previous cases', casesNextLabel: lang === 'ru' ? 'Следующие кейсы' : 'Next cases',
-      ...(() => { const cc = this.casesCols(cwS), car = cc !== 2; return {
+      ...(() => { const cc = this.casesCols(cwS), car = cc >= 3; return {
         casesPrevShow: car && !(this.state.cStart ?? true), casesNextShow: car && !this.state.cEnd,
-        casesFlow: car ? 'column' : 'row', casesTplCols: car ? 'none' : 'repeat(2,minmax(0,1fr))', casesOverflow: car ? 'auto' : 'visible', casesOverflowY: car ? 'hidden' : 'visible', casesSnap: car ? 'x mandatory' : 'none',
+        casesFlow: car ? 'column' : 'row', casesTplCols: car ? 'none' : 'repeat(' + cc + ',minmax(0,1fr))', casesOverflow: car ? 'auto' : 'visible', casesOverflowY: car ? 'hidden' : 'visible', casesSnap: car ? 'x mandatory' : 'none',
         caseColW: cc >= 3 ? 'calc((100% - 2 * clamp(16px,2vw,24px)) / 3)' : car ? '86%' : 'auto' }; })(),
       panelRef: this.panelRef,
       casesHeadCols: 'repeat(' + this.casesCols(cwS) + ',minmax(0,1fr))',
