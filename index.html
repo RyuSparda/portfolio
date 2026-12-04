@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Никита Сапожников — продуктовый дизайнер. 10 лет в B2C и B2B: кейсы Movavi, S7, SIEM «Агата», Globus.">
+<link rel="preconnect" href="https://unpkg.com" crossorigin="">
+<link rel="preload" as="script" href="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="">
+<link rel="preload" as="script" href="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="">
+<style>html,body{background:#0A0A0A}</style>
+<script src="./support.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114808185', 'ym');
+
+    ym(114808185, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114808185" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Никита Сапожников — продуктовый дизайнер</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#0A0A0A;color:#F2F0EE;font-family:'Space Grotesk','Onest',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}
+a:hover{color:#FF3B1F}
+::selection{background:#FF3B1F;color:#0A0A0A}
+html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
+@keyframes nsPulse{0%{box-shadow:0 0 0 0 rgba(255,59,31,.6)}70%{box-shadow:0 0 0 8px rgba(255,59,31,0)}100%{box-shadow:0 0 0 0 rgba(255,59,31,0)}}
+@keyframes nsGlA{0%{clip-path:inset(12% 0 70% 0);transform:translate(-8px,0)}15%{clip-path:inset(55% 0 28% 0);transform:translate(6px,0)}30%{clip-path:inset(30% 0 52% 0);transform:translate(-4px,0)}45%{clip-path:inset(78% 0 6% 0);transform:translate(9px,0)}60%{clip-path:inset(4% 0 86% 0);transform:translate(-6px,0)}75%,100%{clip-path:inset(100% 0 0 0);transform:none}}
+@keyframes nsGlB{0%{clip-path:inset(62% 0 18% 0);transform:translate(7px,0)}15%{clip-path:inset(20% 0 66% 0);transform:translate(-9px,0)}30%{clip-path:inset(84% 0 4% 0);transform:translate(5px,0)}45%{clip-path:inset(40% 0 44% 0);transform:translate(-7px,0)}60%{clip-path:inset(8% 0 80% 0);transform:translate(4px,0)}75%,100%{clip-path:inset(100% 0 0 0);transform:none}}
+@keyframes nsGlBars{0%,100%{opacity:0}10%,40%{opacity:1}55%{opacity:0}}
+@keyframes nsScan{0%{transform:translateY(-20vh)}100%{transform:translateY(120vh)}}
+@keyframes nsBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes nsFlicker{0%,96%,100%{opacity:1}97%{opacity:.35}98%{opacity:.9}99%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){[data-ns-anim]{animation:none!important}}
+@keyframes nsGlitch{0%,88%,100%{transform:none;text-shadow:none;clip-path:none}89%{transform:translate(-2px,0) skewX(-4deg);text-shadow:3px 0 0 rgba(255,59,31,.85),-2px 0 0 rgba(120,220,255,.5);clip-path:inset(8% 0 52% 0)}90%{transform:translate(3px,0);text-shadow:-3px 0 0 rgba(255,59,31,.85),2px 0 0 rgba(120,220,255,.5);clip-path:inset(46% 0 12% 0)}91%{transform:translate(-1px,0) skewX(2deg);text-shadow:2px 0 0 rgba(255,59,31,.7);clip-path:none}92%{transform:none;text-shadow:-1px 0 0 rgba(255,59,31,.5);clip-path:inset(62% 0 4% 0)}93%{transform:none;text-shadow:none;clip-path:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.ns-cases::-webkit-scrollbar{display:none}
+</style>
+</helmet>
+
+<sc-if value="{{ showGrid }}" hint-placeholder-val="{{ true }}">
+  <div aria-hidden="true" style="position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(to right, rgba(255,255,255,.055) 1px, transparent 1px),{{ rowBg }};background-size:{{ colW }}px 100%,100% {{ rowStep }}px;background-position:{{ gridX }}px 0,0 0"></div>
+</sc-if>
+
+<div style="position:relative;z-index:1">
+
+<header style="position:sticky;top:0;z-index:20;background:rgba(10,10,10,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1)">
+  <div style="max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px);height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <a href="#top" style="display:flex;align-items:center;flex:none"><span style="width:32px;height:32px;box-sizing:border-box;display:grid;place-items:center;background:#0A0A0A;color:#F2F0EE;border:1px solid #F2F0EE;font-weight:700;font-size:13px;letter-spacing:-.02em;flex:none;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-3px,-3px);box-shadow:3px 3px 0 #FF3B1F">NS</span></a>
+    <sc-if value="{{ openToWork }}" hint-placeholder-val="{{ true }}"><span style="display:inline-flex;align-items:center;gap:8px;padding:5px 9px;border:1px solid #FF3B1F;color:#F2F0EE;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;margin-right:auto">{{ pulseDot }}{{ t.status }}</span></sc-if>
+    <div style="display:flex;align-items:center;gap:clamp(12px,3vw,32px)">
+      <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+        <nav style="display:flex;gap:28px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap">
+          <a href="#cases" style="color:#A6A29E" style-hover="color:#F2F0EE">{{ t.navCases }}</a>
+          <a href="#shots" style="color:#A6A29E" style-hover="color:#F2F0EE">{{ t.navShots }}</a>
+          <a href="#contact" style="color:#A6A29E" style-hover="color:#F2F0EE">{{ t.navContact }}</a>
+        </nav>
+      </sc-if>
+      <div role="group" aria-label="Language" style="display:flex;border:1px solid rgba(255,255,255,.25)">
+        <button onClick="{{ setEn }}" aria-pressed="{{ isEn }}" style="appearance:none;border:0;cursor:pointer;padding:7px 11px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;background:{{ enBg }};color:{{ enFg }};transition:background .2s,color .2s">EN</button>
+        <button onClick="{{ setRu }}" aria-pressed="{{ isRu }}" style="appearance:none;border:0;cursor:pointer;padding:7px 11px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;background:{{ ruBg }};color:{{ ruFg }};transition:background .2s,color .2s">RU</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section style="max-width:1440px;margin:0 auto;padding:clamp(64px,11vw,144px) clamp(16px,4vw,48px) clamp(40px,5.5vw,80px)">
+  <h1 data-reveal="" style="visibility:hidden;margin:0 0 0 -.06em;font-weight:600;font-size:clamp(44px,8vw,140px);line-height:1;letter-spacing:-.055em">
+    <span ref="{{ titleRef }}" style="display:inline-block;white-space:nowrap;animation:nsGlitch 7s steps(1,end) 2s infinite;will-change:transform"><span style="display:block">{{ t.h1a }}</span><span style="display:block">{{ t.h1b }}<span style="color:#FF3B1F">.</span></span></span>
+  </h1>
+
+  <div ref="{{ heroGrid }}" style="margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:{{ heroCols }};gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)">
+    <div data-reveal="" style="background:#0A0A0A;padding:clamp(20px,2.5vw,32px);display:flex;flex-direction:column;gap:20px">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ t.aboutLabel }}</span>
+      
+      <p style="margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;text-wrap:pretty;white-space:pre-line">{{ aboutText }}</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:auto">
+        <sc-for list="{{ t.tags }}" as="tag" hint-placeholder-count="4">
+          <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;padding:5px 8px;border:1px solid rgba(255,255,255,.22);color:#A6A29E">{{ tag }}</span>
+        </sc-for>
+      </div>
+    </div>
+
+    <div data-reveal="" style="background:#0A0A0A;display:grid;grid-template-rows:1fr 1fr;gap:1px;background-color:rgba(255,255,255,.14)">
+      <div style="background:#0A0A0A;padding:clamp(20px,2.5vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:12px">
+        <span style="font-size:clamp(48px,5vw,72px);font-weight:600;line-height:1;letter-spacing:-.04em;color:#FF3B1F">{{ t.m1v }}</span>
+        <span style="font:500 15px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ t.m1l }}</span>
+      </div>
+      <div style="background:#0A0A0A;padding:clamp(20px,2.5vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:12px">
+        <span style="font-size:clamp(48px,5vw,72px);font-weight:600;line-height:1;letter-spacing:-.04em;color:#FF3B1F">{{ t.m2v }}</span>
+        <span style="font:500 15px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ t.m2l }}</span>
+      </div>
+    </div>
+
+    <div data-reveal="" style="background:#0A0A0A;padding:clamp(20px,2.5vw,32px);display:flex;flex-direction:column;justify-content:flex-end;gap:14px">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#A6A29E;margin-bottom:auto">{{ t.ctaLabel }}</span>
+      <a onClick="{{ goalTg }}" href="{{ t.contactHref }}" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:12px;height:60px;box-sizing:border-box;padding:0 20px;background:#FF3B1F;color:#0A0A0A;font-weight:600;font-size:17px;border:1px solid #FF3B1F;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #F2F0EE;color:#0A0A0A">
+        <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaTg }}</span><span style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:nowrap;flex:none">{{ t.contactHandle }}</span>
+      </a>
+      <a onClick="{{ goalCv }}" href="{{ cvHref }}" download="{{ t.cvName }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;height:60px;box-sizing:border-box;padding:0 20px;background:#0A0A0A;color:#F2F0EE;font-weight:600;font-size:17px;border:1px solid #F2F0EE;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #FF3B1F;color:#F2F0EE">
+        <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaCv }}</span><span style="font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;white-space:nowrap;flex:none">PDF ↓</span>
+      </a>
+    </div>
+    <sc-if value="{{ gap4 }}" hint-placeholder-val="{{ false }}">
+      <div aria-hidden="true" style="position:relative;background:#0A0A0A;min-height:220px;overflow:hidden"><img src="assets/mario.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;image-rendering:pixelated"></div>
+    </sc-if>
+  </div>
+</section>
+
+<section id="cases" style="max-width:1440px;margin:0 auto;padding:clamp(40px,5.5vw,80px) clamp(16px,4vw,48px);scroll-margin-top:64px">
+  <div data-reveal="" style="display:grid;grid-template-columns:{{ casesHeadCols }};gap:16px clamp(16px,2vw,24px);align-items:last baseline;padding-bottom:0">
+    <div style="display:flex;flex-direction:column;gap:14px;grid-column:1 / -2">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ t.workLabel }}</span>
+      <h2 style="margin:0 0 0 -.06em;font-weight:600;font-size:clamp(32px,4.5vw,68px);line-height:.95;letter-spacing:-.045em;white-space:pre-line">{{ t.casesTitle }}</h2>
+    </div>
+    <p style="margin:0;font:500 15px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;text-wrap:pretty">{{ t.casesNote }}</p>
+  </div>
+
+  <div style="position:relative;margin-top:calc(clamp(24px,3vw,40px) - 8px)">
+  <div ref="{{ casesRef }}" onScroll="{{ onCasesScroll }}" class="ns-cases" style="margin:0 -8px -8px;padding:8px;display:grid;grid-auto-flow:{{ casesFlow }};grid-template-columns:{{ casesTplCols }};grid-auto-columns:{{ caseColW }};gap:clamp(16px,2vw,24px);overflow-x:{{ casesOverflow }};overflow-y:{{ casesOverflowY }};scroll-snap-type:{{ casesSnap }};scroll-padding:0 8px;scrollbar-width:none;overscroll-behavior-x:contain">
+    <sc-for list="{{ casesView }}" as="c" hint-placeholder-count="4">
+      <article data-reveal="" role="button" tabIndex="0" onClick="{{ c.open }}" onKeyDown="{{ c.key }}" onMouseEnter="{{ c.enter }}" onMouseLeave="{{ c.leave }}" style="scroll-snap-align:start;cursor:pointer;display:flex;flex-direction:column;background:#0E0E0E;border:1px solid rgba(255,255,255,.16);transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s;outline:none" style-hover="transform:translate(-6px,-6px);box-shadow:6px 6px 0 #FF3B1F;border-color:#FF3B1F" style-focus="border-color:#FF3B1F;box-shadow:6px 6px 0 #FF3B1F">
+        <div style="position:relative;aspect-ratio:16/10;background:repeating-linear-gradient(135deg,#141414 0 10px,#191919 10px 20px);border-bottom:1px solid rgba(255,255,255,.12);display:flex;align-items:flex-end;justify-content:space-between;padding:14px;gap:12px;overflow:hidden">
+          <sc-if value="{{ c.coverZoom }}" hint-placeholder-val="{{ false }}"><img src="{{ c.cover }}" alt="" loading="lazy" style="position:absolute;top:-25.2%;left:-29.3%;width:158.7%;height:165%;max-width:none;object-fit:fill;object-position:center;display:block;transform:scale({{ c.imgScale }});transition:transform .5s cubic-bezier(.2,.7,.2,1)"></sc-if>
+          <sc-if value="{{ c.coverPhones }}" hint-placeholder-val="{{ false }}">
+            <img src="{{ c.phoneBg }}" alt="" aria-hidden="true" loading="lazy" style="position:absolute;inset:-15%;width:130%;height:130%;max-width:none;object-fit:cover;filter:blur(40px) saturate(1.1) brightness(1.7) contrast(.75);pointer-events:none">
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4%;padding:7% 6% 0;transform:scale({{ c.imgScale }});transition:transform .5s cubic-bezier(.2,.7,.2,1)">
+              <sc-for list="{{ c.coverPhones }}" as="p" hint-placeholder-count="3">
+                <img src="{{ p.src }}" alt="" loading="lazy" style="height:{{ p.h }};width:auto;max-width:30%;object-fit:contain;display:block;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.55);transform:translateY({{ p.y }})">
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ c.coverPlain }}" hint-placeholder-val="{{ false }}"><img src="{{ c.cover }}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ c.coverPos }};display:block;transform-origin:{{ c.coverPos }};transform:translateX({{ c.imgShift }}) scale({{ c.imgScale }});transition:transform .5s cubic-bezier(.2,.7,.2,1)"></sc-if>
+          <div aria-hidden="true" style="position:absolute;inset:0;background:#0A0A0A;opacity:{{ c.dim }};transition:opacity .35s;pointer-events:none"></div>
+          {{ c.glitch }}
+          <sc-if value="{{ c.noCover }}" hint-placeholder-val="{{ true }}"><div aria-hidden="true" style="position:absolute;inset:0;display:grid;place-items:center;pointer-events:none"><span style="font-weight:600;font-size:clamp(56px,7vw,96px);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.3)">NDA</span></div></sc-if>
+        </div>
+        <div style="padding:clamp(18px,2vw,24px);display:flex;flex-direction:column;gap:16px;flex:1">
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#A6A29E">{{ c.industry }}</span><h3 style="margin:0;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.025em;text-wrap:pretty">{{ c.titleView }}</h3></div>
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;line-height:1.45">
+            <div style="display:flex;flex-direction:column;gap:4px"><span style="font:500 12px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.roleLabel }}</span><span style="color:#C9C5C1">{{ c.role }}</span></div>
+            <div style="display:flex;flex-direction:column;gap:4px"><span style="font:500 12px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.taskLabel }}</span><span style="color:#C9C5C1;text-wrap:pretty">{{ c.task }}</span></div>
+          </div>
+          <div style="margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);display:flex;align-items:last baseline;gap:12px">
+            <span style="font-weight:600;font-size:clamp(36px,3.4vw,48px);line-height:1;letter-spacing:-.04em;color:#FF3B1F;flex:none;white-space:nowrap">{{ c.resV }}</span>
+            <span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{{ c.resLView }}</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:nowrap">
+            <div style="display:flex;flex-wrap:nowrap;gap:6px;flex:1 1 auto;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent)">
+              <sc-for list="{{ c.tags }}" as="tg" hint-placeholder-count="3">
+                <span style="font:500 12px/16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;padding:5px 8px;border:1px solid rgba(255,255,255,.22);color:#A6A29E;white-space:nowrap;flex:none">{{ tg }}</span>
+              </sc-for>
+            </div>
+            <span style="flex:none;white-space:nowrap;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em">{{ t.open }} →</span>
+          </div>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+    <sc-if value="{{ casesPrevShow }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ casesPrev }}" aria-label="{{ casesPrevLabel }}" style="position:absolute;top:50%;left:clamp(-24px,-1.6vw,-8px);transform:translateY(-50%);z-index:3;width:48px;height:48px;background:#0A0A0A;border:1px solid rgba(255,255,255,.35);color:#F2F0EE;font:600 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">←</button></sc-if>
+    <sc-if value="{{ casesNextShow }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ casesNext }}" aria-label="{{ casesNextLabel }}" style="position:absolute;top:50%;right:clamp(-24px,-1.6vw,-8px);transform:translateY(-50%);z-index:3;width:48px;height:48px;background:#0A0A0A;border:1px solid rgba(255,255,255,.35);color:#F2F0EE;font:600 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">→</button></sc-if>
+  </div>
+</section>
+
+<section id="shots" style="max-width:1440px;margin:0 auto;padding:clamp(40px,5.5vw,80px) clamp(16px,4vw,48px);scroll-margin-top:64px">
+  <div data-reveal="" style="display:grid;grid-template-columns:{{ shotHeadCols }};gap:16px clamp(16px,2vw,24px);align-items:last baseline">
+    <div style="display:flex;flex-direction:column;gap:14px;grid-column:1 / -2">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ t.shotsLabel }}</span>
+      <h2 style="margin:0 0 0 -.06em;font-weight:600;font-size:clamp(32px,4.5vw,68px);line-height:.95;letter-spacing:-.045em;white-space:pre-line">{{ t.shotsTitle }}</h2>
+    </div>
+    <p style="margin:0;font:500 15px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;text-wrap:pretty">{{ t.shotsNote }}</p>
+  </div>
+  <div style="margin-top:clamp(24px,3vw,40px);display:grid;grid-template-columns:{{ shotCols }};gap:clamp(16px,2vw,24px)">
+    <sc-for list="{{ shots }}" as="s" hint-placeholder-count="3">
+      <article data-reveal="" role="button" tabIndex="0" onClick="{{ s.open }}" onKeyDown="{{ s.key }}" onMouseEnter="{{ s.enter }}" onMouseLeave="{{ s.leave }}" onFocus="{{ s.enter }}" onBlur="{{ s.leave }}" style="cursor:{{ s.cursor }};grid-column:{{ s.gc }};grid-row:{{ s.gr }};display:flex;flex-direction:column;outline:none;min-width:0;background:#0E0E0E;border:1px solid {{ s.bc }};box-shadow:{{ s.sh }};transform:{{ s.tr }};transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s">
+        <div style="position:relative;flex:1;min-height:0;aspect-ratio:{{ s.ar }};background:#141414;border-bottom:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;overflow:hidden">
+          <sc-if value="{{ s.fill }}" hint-placeholder-val="{{ false }}"><img src="{{ s.src }}" alt="" aria-hidden="true" loading="lazy" style="position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(40px) saturate(1.2);opacity:.55;display:block"></sc-if><sc-if value="{{ s.src }}" hint-placeholder-val="{{ false }}"><img src="{{ s.src }}" alt="" loading="lazy" style="position:{{ s.ipos }};inset:0;width:100%;height:{{ s.ih }};object-fit:{{ s.fit }};display:block"></sc-if>
+          <div aria-hidden="true" style="position:absolute;inset:0;background:#0A0A0A;opacity:{{ s.dim }};transition:opacity .35s;pointer-events:none"></div>
+          {{ s.glitch }}
+          <sc-if value="{{ s.empty }}" hint-placeholder-val="{{ true }}"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#77736F;text-transform:uppercase;letter-spacing:.08em">{{ t.shotCover }}</span></sc-if>
+          <sc-if value="{{ s.multi }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;left:12px;bottom:12px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">1 / {{ s.count }}</span></sc-if>
+          <sc-if value="{{ s.src }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:grid;place-items:center;box-sizing:border-box;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:{{ s.iconOp }};transform:translateY({{ s.iconY }});transition:opacity .2s,transform .25s cubic-bezier(.2,.7,.2,1)">⤢</span></sc-if>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;padding:clamp(18px,2vw,24px);box-sizing:border-box;min-height:{{ s.tmh }}" data-shot-text="">
+          <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#A6A29E">{{ s.meta }}</span>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(20px,1.8vw,24px);line-height:1.15;letter-spacing:-.02em;text-wrap:balance">{{ s.title }}</h3>
+          <p style="margin:0;font-size:15px;line-height:1.5;color:#C9C5C1;text-wrap:pretty">{{ s.text }}</p>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<section id="contact" style="max-width:1440px;margin:0 auto;padding:clamp(40px,5.5vw,80px) clamp(16px,4vw,48px) clamp(32px,4vw,48px);scroll-margin-top:64px">
+  <div data-reveal="" style="border:1px solid #FF3B1F;background:#0A0A0A;display:grid;grid-template-columns:{{ contactCols }};align-items:stretch">
+    <div style="display:flex;flex-direction:column;justify-content:{{ contactTitleJc }};gap:18px;grid-column:{{ contactSpan }};padding:clamp(24px,3vw,40px)">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F;margin-bottom:{{ contactLabelMb }}">{{ t.contactLabel }}</span>
+      <h2 style="margin:0;font-weight:600;font-size:{{ contactH2 }};line-height:.95;letter-spacing:-.045em;text-wrap:balance">{{ t.contactTitle }}</h2>
+      <sc-if value="{{ contactTextLeft }}" hint-placeholder-val="{{ false }}"><p style="margin:auto 0 0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;color:#F2F0EE;text-wrap:wrap">{{ t.contactText }}</p></sc-if>
+    </div>
+    
+    <div style="grid-column:{{ contactBtnCol }};display:grid;grid-template-columns:{{ contactBtnCols }};align-self:stretch;align-content:end;gap:14px;padding:clamp(24px,3vw,40px);padding-bottom:{{ contactBtnPb }};border-left:{{ contactBl }};border-top:{{ contactBtnBt }}">
+      <sc-if value="{{ contactTextRight }}" hint-placeholder-val="{{ true }}"><p style="grid-column:1 / -1;order:-2;margin:0 0 10px;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;color:#F2F0EE;text-wrap:wrap">{{ t.contactText }}</p></sc-if>
+      <a onClick="{{ goalCv }}" href="{{ cvHref }}" download="{{ t.cvName }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;height:68px;box-sizing:border-box;padding:0 22px;border:1px solid #F2F0EE;font-weight:600;font-size:18px;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #FF3B1F;color:#F2F0EE">
+        <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaCv }}</span><span style="font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;white-space:nowrap;flex:none">PDF ↓</span>
+      </a>
+      <a onClick="{{ goalTg }}" href="{{ t.contactHref }}" target="_blank" rel="noopener" style="order:{{ contactTgOrder }};display:flex;justify-content:space-between;align-items:center;gap:12px;height:68px;box-sizing:border-box;padding:0 22px;background:#FF3B1F;color:#0A0A0A;font-weight:600;font-size:18px;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #F2F0EE;color:#0A0A0A">
+        <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaTg }}</span><span style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:nowrap;flex:none">{{ t.contactHandle }}</span>
+      </a>
+    </div>
+  </div>
+  <footer style="margin-top:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">
+    <span>© 2026 {{ t.shortName }}</span>
+    <a href="#top" style="color:#A6A29E">{{ t.top }} ↑</a>
+  </footer>
+</section>
+
+</main>
+</div>
+
+<sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ close }}" onScroll="{{ onModalScroll }}" ref="{{ modalRef }}" role="dialog" aria-modal="true" style="position:fixed;inset:0;z-index:50;background:rgba(5,5,5,.86);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow-y:auto;padding:clamp(0px,3vw,40px)">
+    <sc-if value="{{ toDescShow }}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{ toDesc }}" style="position:fixed;left:50%;bottom:clamp(16px,3vw,28px);transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:10px;height:48px;box-sizing:border-box;padding:0 20px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#F2F0EE;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">{{ t.toDesc }}<span aria-hidden="true" style="color:#FF3B1F">↓</span></button>
+    </sc-if>
+    <div ref="{{ panelRef }}" onClick="{{ stop }}" style="max-width:1120px;margin:0 auto;background:#0E0E0E;border:1px solid #FF3B1F;box-shadow:10px 10px 0 #FF3B1F;opacity:0;transform:translateY(24px);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)">
+      <div style="position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(16px,3vw,28px);background:#0E0E0E;border-bottom:1px solid rgba(255,255,255,.12);font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em">
+        <span><span style="color:#FF3B1F">{{ m.num }}</span> / {{ casesTotal }} · {{ m.industry }}</span>
+        <button onClick="{{ close }}" aria-label="{{ t.close }}" style="appearance:none;cursor:pointer;background:transparent;color:#F2F0EE;border:1px solid rgba(255,255,255,.3);padding:8px 12px;font:inherit;letter-spacing:inherit;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">{{ t.close }} ✕</button>
+      </div>
+      <sc-if value="{{ m.hasGallery }}" hint-placeholder-val="{{ true }}">
+      <div style="position:relative;border-bottom:1px solid rgba(255,255,255,.12)">
+        <div ref="{{ carRef }}" onScroll="{{ onCarScroll }}" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain">
+          <sc-for list="{{ slides }}" as="s" hint-placeholder-count="3">
+            <div style="flex:0 0 100%;aspect-ratio:{{ slideAspect }};scroll-snap-align:start;background:repeating-linear-gradient(135deg,#141414 0 10px,#191919 10px 20px);display:grid;place-items:center;position:relative;overflow:hidden">
+              <sc-if value="{{ s.src }}" hint-placeholder-val="{{ false }}">
+                <img src="{{ s.src }}" alt="" aria-hidden="true" loading="lazy" draggable="false" style="position:absolute;inset:-10%;width:120%;height:120%;max-width:none;object-fit:cover;filter:blur(48px) saturate(1.4) brightness(.55);pointer-events:none">
+                <img src="{{ s.src }}" alt="" loading="lazy" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain">
+              </sc-if>
+              <sc-if value="{{ s.empty }}" hint-placeholder-val="{{ true }}">
+                <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#77736F;text-transform:uppercase;letter-spacing:.08em">{{ t.coverWide }} · {{ s.n }}</span>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;pointer-events:none">
+          <sc-if value="{{ multiSlides }}" hint-placeholder-val="{{ true }}"><span style="pointer-events:auto;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">{{ slideLabel }}</span></sc-if><sc-if value="{{ singleSlide }}" hint-placeholder-val="{{ false }}"><span></span></sc-if>
+          <div style="display:flex;gap:6px;pointer-events:auto">
+            <button type="button" onClick="{{ lbOpen }}" aria-label="На весь экран" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">⤢</button>
+            <sc-if value="{{ multiSlides }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ carPrev }}" aria-label="Назад" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">←</button>
+            <button type="button" onClick="{{ carNext }}" aria-label="Вперёд" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">→</button></sc-if>
+          </div>
+        </div>
+      </div>
+      </sc-if>
+      <div style="padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:clamp(28px,4vw,48px)">
+        <div style="display:flex;flex-direction:column;gap:20px">
+          <h2 style="margin:0;font-weight:600;font-size:clamp(32px,4.4vw,60px);line-height:1;letter-spacing:-.04em;text-wrap:pretty;max-width:none;width:100%">{{ m.title }}</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)">
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.roleLabel }}</span><span>{{ m.role }}</span><sc-if value="{{ m.dates }}" hint-placeholder-val="{{ true }}"><span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ m.dates }}</span></sc-if></div>
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.periodLabel }}</span><span>{{ m.period }}</span></div>
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.teamLabel }}</span><span>{{ m.team }}</span><sc-if value="{{ m.url }}" hint-placeholder-val="{{ false }}"><a href="{{ m.url }}" target="_blank" rel="noopener" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#FF3B1F;text-decoration:none;white-space:nowrap" style-hover="text-decoration:underline">{{ m.urlLabel }} ↗</a></sc-if></div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(max(calc((100% - 2px) / 3), min(100%, calc((602px - 100%) * 999))),1fr));gap:clamp(32px,4vw,48px) 1px">
+        <div style="grid-column:1 / -2;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);padding-right:clamp(16px,3vw,40px)">
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">01 — {{ t.myRoleLabel }}</span>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#DAD6D2;text-wrap:pretty">{{ m.myRole }}</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">02 — {{ t.goalLabel }}</span>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#DAD6D2;text-wrap:pretty">{{ m.goal }}</p>
+          </div>
+          <sc-if value="{{ m.challenge }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:12px">
+            <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ m.nCh }} — {{ t.challengeLabel }}</span>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#DAD6D2;text-wrap:pretty">{{ m.challenge }}</p>
+          </div></sc-if>
+          <sc-if value="{{ m.hasProblems }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:12px">
+            <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ m.nPr }} — {{ t.problemsLabel }}</span>
+            <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+              <sc-for list="{{ m.problemsList }}" as="s" hint-placeholder-count="3">
+                <li style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;font-size:16px;line-height:1.5;color:#DAD6D2;text-wrap:pretty"><span style="font:500 12px/2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;white-space:pre;color:#77736F">{{ s.n }}<span style="visibility:hidden"> — </span></span><span><sc-if value="{{ s.h }}" hint-placeholder-val="{{ false }}"><strong style="font-weight:600;color:#F2F0EE">{{ s.h }} </strong></sc-if>{{ s.text }}</span></li>
+              </sc-for>
+            </ol>
+          </div></sc-if>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ m.nRes }} — {{ t.resultLabel }}</span>
+            <sc-if value="{{ m.resSingle }}" hint-placeholder-val="{{ true }}"><p style="white-space:pre-line;margin:0;font-size:17px;line-height:1.55;color:#DAD6D2;text-wrap:pretty">{{ m.resultsText }}</p></sc-if>
+            <sc-if value="{{ m.resMulti }}" hint-placeholder-val="{{ false }}">
+              <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+                <sc-for list="{{ m.resList }}" as="s" hint-placeholder-count="3">
+                  <li style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;font-size:16px;line-height:1.5;color:#DAD6D2;text-wrap:pretty"><span style="font:500 12px/2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;white-space:pre;color:#77736F">{{ s.n }}<span style="visibility:hidden"> — </span></span><span>{{ s.pre }}<strong style="font-weight:600;color:#F2F0EE">{{ s.hl }}</strong>{{ s.post }}</span></li>
+                </sc-for>
+              </ol>
+            </sc-if>
+          </div>
+        </div>
+          <sc-if value="{{ m.company }}" hint-placeholder-val="{{ false }}">
+            <aside style="grid-column:-2 / -1;align-self:start;display:flex;flex-direction:column;gap:12px;padding-left:16px;border-left:1px solid rgba(255,255,255,.12)">
+              <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ t.companyLabel }}</span>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:#A6A29E;text-wrap:pretty">{{ m.company }}</p>
+              <sc-if value="{{ m.qText }}" hint-placeholder-val="{{ false }}">
+                <figure style="margin:20px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:14px">
+                  <span aria-hidden="true" style="font-weight:600;font-size:48px;line-height:.6;color:#FF3B1F">“</span>
+                  <blockquote style="margin:0;font-size:15px;line-height:1.6;color:#A6A29E;text-wrap:pretty">{{ m.qText }}</blockquote>
+                  <figcaption style="display:flex;flex-direction:column;gap:4px">
+                    <strong style="font-weight:700;font-size:15px;color:#F2F0EE">{{ m.qName }}</strong>
+                    <span style="font:500 12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ m.qTitle }}</span>
+                  </figcaption>
+                </figure>
+              </sc-if>
+            </aside>
+          </sc-if>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;flex-wrap:wrap;gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)">
+            <sc-for list="{{ m.results }}" as="r" hint-placeholder-count="3">
+              <div style="flex:1 1 220px;min-width:0;box-sizing:border-box;background:#0E0E0E;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:10px">
+                <span style="font-weight:600;font-size:clamp(36px,4vw,56px);line-height:1;letter-spacing:-.04em;color:#FF3B1F">{{ r.v }}</span>
+                <span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ r.l }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div data-case-nav="" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:{{ navWrap }};padding-top:20px;border-top:1px solid rgba(255,255,255,.12)">
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <sc-for list="{{ m.tags }}" as="tg" hint-placeholder-count="3">
+              <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;padding:5px 8px;border:1px solid rgba(255,255,255,.22);color:#A6A29E">{{ tg }}</span>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:nowrap;gap:10px;flex:none;width:{{ navBtnsW }}">
+            <sc-if value="{{ hasPrev }}" hint-placeholder-val="{{ false }}"><button onClick="{{ prev }}" style="flex:{{ navBtnFlex }};min-width:0;appearance:none;cursor:pointer;background:transparent;color:#F2F0EE;border:1px solid rgba(255,255,255,.25);padding:13px 17px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;transition:transform .2s,box-shadow .2s,border-color .2s" style-hover="transform:translate(-3px,-3px);box-shadow:3px 3px 0 #FF3B1F;border-color:#F2F0EE">← {{ prevLabel }}</button></sc-if>
+            <button onClick="{{ next }}" style="flex:{{ navBtnFlex }};min-width:0;appearance:none;cursor:pointer;background:#F2F0EE;color:#0A0A0A;border:0;padding:14px 18px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-3px,-3px);box-shadow:3px 3px 0 #FF3B1F">{{ nextLabel }} →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</sc-if>
+{{ hud }}
+<sc-if value="{{ toWorkShow }}" hint-placeholder-val="{{ false }}">
+  <a href="#cases" style="position:fixed;left:50%;bottom:clamp(16px,3vw,28px);transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:10px;height:48px;box-sizing:border-box;padding:0 20px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#F2F0EE;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;text-decoration:none;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">{{ t.toWork }}<span aria-hidden="true" style="color:#FF3B1F">↓</span></a>
+</sc-if>
+<sc-if value="{{ lbShow }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-modal="true" onClick="{{ lbClose }}" style="position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)">
+    {{ lbImg }}
+    <sc-if value="{{ multiSlides }}" hint-placeholder-val="{{ true }}"><div onClick="{{ stop }}" style="position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px">
+      <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">{{ slideLabel }}</span>
+      <div style="display:flex;gap:6px">
+        <button type="button" onClick="{{ carPrev }}" aria-label="Назад" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">←</button>
+        <button type="button" onClick="{{ carNext }}" aria-label="Вперёд" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">→</button>
+      </div>
+    </div></sc-if>
+    <button type="button" onClick="{{ lbClose }}" aria-label="Закрыть" style="position:absolute;top:16px;right:16px;width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">✕</button>
+  </div>
+</sc-if>
+<sc-if value="{{ shotShow }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-modal="true" onClick="{{ shotClose }}" style="position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)">
+    {{ shotImg }}
+    <sc-if value="{{ shotMulti }}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{ shotPrev }}" aria-label="Назад" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);width:44px;height:44px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#F2F0EE;font-size:18px;cursor:pointer;display:grid;place-items:center;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">←</button>
+      <button type="button" onClick="{{ shotNext }}" aria-label="Вперёд" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);width:44px;height:44px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#F2F0EE;font-size:18px;cursor:pointer;display:grid;place-items:center;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">→</button>
+      <span style="position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;color:#A6A29E">{{ shotCount }}</span>
+    </sc-if>
+    <button type="button" onClick="{{ shotClose }}" aria-label="Закрыть" style="position:absolute;top:16px;right:16px;width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">✕</button>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;openToWork&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Статус&quot;},&quot;showGrid&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Фон&quot;},&quot;rowLines&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Фон&quot;},&quot;gridColumns&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:12,&quot;min&quot;:4,&quot;max&quot;:16,&quot;step&quot;:1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Фон&quot;},&quot;defaultLang&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;auto&quot;,&quot;en&quot;,&quot;ru&quot;],&quot;default&quot;:&quot;auto&quot;,&quot;tsType&quot;:&quot;'auto'|'ru'|'en'&quot;,&quot;section&quot;:&quot;Язык&quot;},&quot;animations&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Анимации&quot;}}">
+const T = {
+  ru: {
+    shortName: 'Никита Сапожников', first: 'Никита', last: 'Сапожников',
+    navCases: 'Кейсы', navShots: 'Концепты', toWork: 'Мои работы', toDesc: 'К описанию', navContact: 'Контакты', workLabel: 'Работы', contactLabel: 'Контакты',
+    status: 'Open to work', loc: 'Новосибирск · GMT+7 · удалённо',
+    cvUrl: 'assets/cv-ru.pdf', cvName: 'Сапожников Никита — резюме продуктового дизайнера.pdf',
+    aboutLabel: 'Обо мне', h1a: 'Привет, я Никита —', h1b: 'продуктовый дизайнер',
+    about: 'Я делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом.',
+    tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
+    m1v: '−35%', m1l: 'обращений в техподдержку интранет-портала S7 после упрощения логики интерфейса',
+    m2v: '×5', m2l: 'рост прибыли Movavi Video Suite и 1‑е место в компании по прибыли с допродаж за 2 года',
+    ctaLabel: 'Связаться', ctaTg: 'Написать в Telegram', contactHref: 'https://t.me/RyuSparda', contactHandle: '@RyuSparda ↗', ctaCv: 'Скачать резюме',
+    casesTitle: 'Избранные\nкейсы',
+    casesNote: 'Четыре проекта из разных индустрий. Открой карточку — внутри задача, решение и результат в цифрах.',
+    roleLabel: 'Роль', taskLabel: 'Задача', solutionLabel: 'Решение', resultLabel: 'Результаты', myRoleLabel: 'Моя роль', goalLabel: 'Цель', challengeLabel: 'Персональный челлендж', problemsLabel: 'Проблемы',
+    periodLabel: 'Навыки', teamLabel: 'Продукт', shotsLabel: 'Концепты', shotsTitle: 'Шоты\nи концепты', shotsNote: 'Визуальные эксперименты и концепты мобильных продуктов. Нажми на шот, чтобы открыть его на весь экран.', shotCover: 'шот · 4:3', companyLabel: 'О компании',
+    open: 'Открыть', close: 'Закрыть', next: 'Следующий кейс', prev: 'Предыдущий кейс',
+    cover: 'обложка · 16:10', ndaNote: 'Скриншоты под NDA', coverWide: 'экран кейса',
+    contactTitle: 'Есть продуктовая задача?',
+    contactText: 'Отвечаю в Telegram в течение дня. Полный опыт и стек — в резюме.',
+    top: 'Наверх'
+  },
+  en: {
+    shortName: 'Nikita Sapozhnikov', first: 'Nikita', last: 'Sapozhnikov',
+    navCases: 'Work', navShots: 'Concepts', toWork: 'My work', toDesc: 'Read the case', navContact: 'Contact', workLabel: 'Selected work', contactLabel: 'Contact',
+    status: 'Open to work', loc: 'Novosibirsk · GMT+7 · remote',
+    cvUrl: 'assets/cv-en.pdf', cvName: 'Nikita Sapozhnikov — Product Designer CV.pdf',
+    aboutLabel: 'About', h1a: 'Hi, I’m Nikita —', h1b: 'digital product designer',
+    about: 'I make overloaded products feel clear. 10 years in B2C and B2B, from multimedia products to intranet portals and SIEM. Every task goes from research to release, and every decision is backed by metrics, not personal taste.',
+    tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
+    m1v: '−35%', m1l: 'support requests on the S7 intranet portal after simplifying its interaction logic',
+    m2v: '×5', m2l: 'profit growth for Movavi Video Suite and #1 in the company for upsell profit within 2 years',
+    ctaLabel: 'Get in touch', ctaTg: 'Send an email', contactHref: 'mailto:sparda6@gmail.com', contactHandle: 'sparda6@gmail.com ↗', ctaCv: 'Download CV',
+    casesTitle: 'Selected\ncases',
+    casesNote: 'Four projects from four different industries. Open a card to see the problem, the solution and the measurable results.',
+    roleLabel: 'Role', taskLabel: 'Task', solutionLabel: 'Solution', resultLabel: 'Results', myRoleLabel: 'My role', goalLabel: 'Goal', challengeLabel: 'Personal challenge', problemsLabel: 'Problems',
+    periodLabel: 'Skills', teamLabel: 'Product', shotsLabel: 'Concepts', shotsTitle: 'Shots\nand concepts', shotsNote: 'Visual experiments and mobile product concepts. Tap a shot to view it full screen.', shotCover: 'shot · 4:3', companyLabel: 'About the company',
+    open: 'Open', close: 'Close', next: 'Next case', prev: 'Previous case',
+    cover: 'cover · 16:10', ndaNote: 'Screens under NDA', coverWide: 'case screen',
+    contactTitle: 'Have a product challenge?',
+    contactText: 'I usually reply to email within a day. My full experience and skill set are in my CV.',
+    top: 'Back to top'
+  }
+};
+
+// Изображения кейсов по порядку карточек. Положите файлы в assets/ и перечислите пути.
+const CASE_ORDER = [3, 1, 0, 2];
+// Скриншот «как было» — первым слайдом в галерее кейса (индекс кейса в CASES → путь)
+const CASE_BEFORE = { 1: 'assets/movavi/0-before.webp' };
+// Картинки только для галереи внутри кейса, без обложки на карточке (кейс S7 — обложка NDA)
+const CASE_GALLERY = { 3: ['assets/s7/1.webp'] };
+const CASE_IMAGES = [
+  ['assets/agata/1.webp', 'assets/agata/2.webp', 'assets/agata/3.webp', 'assets/agata/4.webp', 'assets/agata/5.webp', 'assets/agata/6.webp'],
+  ['assets/movavi/1.webp', 'assets/movavi/2.webp', 'assets/movavi/3.webp', 'assets/movavi/4.webp', 'assets/movavi/5.webp', 'assets/movavi/6.webp'],
+  ['assets/globus/1.webp', 'assets/globus/2.webp', 'assets/globus/3.webp', 'assets/globus/4.webp', 'assets/globus/5.webp', 'assets/globus/6.webp', 'assets/globus/7.webp'],
+  [],
+];
+
+const SHOTS = [
+  { src: 'assets/shots/health-prev-2.webp', imgs: ['assets/shots/health-full-2.webp'], ru: { kind: 'Health', title: 'Здоровье и питание в одном дне', textShort: 'Концепт приложения для здоровья: сводка дня с шагами, пульсом, сном и весом, дневник калорий по приёмам пищи и быстрый поиск продуктов со сканером штрихкода', text: 'Концепт приложения для здоровья: сводка дня с шагами, пульсом, сном и весом, дневник калорий по приёмам пищи и быстрый поиск продуктов со сканером штрихкода. Каждая метрика — отдельная карточка с понятным статусом вместо сырых цифр, а баланс белков, жиров и углеводов виден сразу при добавлении еды', tags: ['Mobile', 'Концепт'] },
+    en: { kind: 'Health', title: 'Your whole day of health and nutrition', textShort: 'A health app concept with a daily summary of steps, heart rate, sleep and weight, a meal-by-meal calorie log, and quick food search with a barcode scanner', text: 'A health app concept with a daily summary of steps, heart rate, sleep and weight, a meal-by-meal calorie log, and quick food search with a barcode scanner. Each metric gets its own card with a clear status instead of raw numbers, and the protein, fat and carb balance updates right as you add food', tags: ['Mobile', 'Concept'] } },
+  { src: 'assets/shots/flight-1.webp', imgs: ['assets/shots/flight-1.webp', 'assets/shots/flight-2.webp'], ru: { kind: 'Travel', title: 'Полёт без тревоги', text: 'Концепт приложения пассажира: посадочный талон с рейсом, местом и QR на одном экране, а в воздухе — скорость, высота, крен и турбулентность простым языком', tags: ['Mobile', 'Концепт'] },
+    en: { kind: 'Travel', title: 'A flight without anxiety', text: 'A passenger app concept: a boarding pass with your flight, seat and QR code on one screen, plus in-flight speed, altitude, bank angle and turbulence explained in plain language', tags: ['Mobile', 'Concept'] } },
+  { src: 'assets/shots/finance-1.webp', imgs: ['assets/shots/finance-1.webp', 'assets/shots/finance-2.webp', 'assets/shots/finance-3.webp'], ru: { kind: 'Fintech', title: 'Курс валют без лишнего шума', text: 'Концепт приложения курсов валют: курсы ЦБ и банков списком с поиском, а на экране валюты — график динамики за любой период и лучшие цены покупки и продажи', tags: ['Mobile', 'Концепт'] },
+    en: { kind: 'Fintech', title: 'Exchange rates without the noise', text: 'A currency exchange app concept with central bank and commercial bank rates in a searchable list. Each currency screen shows a chart for any period and the best buy and sell rates', tags: ['Mobile', 'Concept'] } }
+];
+
+const CASES = [
+  {
+    ru: {
+      industry: 'Кибербезопасность', title: 'SIEM «Агата»: мониторинг сети и рабочих станций', role: 'Продуктовый дизайнер, частично продакт-менеджер', dates: 'с ноября 2021',
+      task: 'Aurum Tech создаёт решения для информационной безопасности. Нужна была современная SIEM-система, которая помогает предотвращать кибератаки и защищать бизнес клиентов.',
+      resV: 'SUS 78', resL: 'по итогам юзабилити-тестов', tags: ['B2B', 'SIEM', 'Инфобез'],
+      period: 'UX/UI, прототипирование, исследования, продакт-менеджмент', team: 'Агата SIEM', company: 'Aurum Tech — стартап, разрабатывающий передовые решения для обеспечения информационной безопасности. Главная цель — создать современную систему управления событиями безопасности (SIEM), которая поможет предотвратить кибератаки и обеспечить надёжную защиту клиентского бизнеса.', url: 'https://aurum-tech.ru/', urlLabel: 'aurum-tech.ru',
+      myRole: 'Создал с нуля, от концепции до реализации, SIEM-систему для мониторинга сети и рабочих станций. Вместе с основателем формировал продуктовую стратегию, а также отвечал за исследования пользователей, UX/UI-дизайн, тексты интерфейса и дизайн-систему для разработки.',
+      goal: 'Собрать сложную SIEM, обеспечив простым интерфейсом.',
+      challenge: 'Поскольку у нас не было продакт-менеджеров, мне пришлось взять на себя ответственность не только за дизайн, но и за продуктовую стратегию и исследования пользователей.',
+      problems_: [
+        { h: 'Огромный объём данных.', t: 'SIEM собирает огромный пул событий из разных источников. Если показать всё, пользователь утонет в информационном шуме. Я определил, какие события агрегировать на верхнем уровне, а какие уводить в детализацию (drill-down), чтобы поток событий не превращался в шум и важное не терялось при группировке.' },
+        { h: 'Плотность выводимых данных.', t: '«Безопасники» любят таблицы с десятками колонок, горячие клавиши и высокую плотность информации. Это конфликтует с целью простого интерфейса. Я разрешил этот конфликт через настраиваемые колонки и группировку данных в виджеты.' },
+        { h: 'Alert fatigue (усталость от алертов).', t: 'Большая часть уведомлений оказываются безвредными. Если интерфейс одинаково громко кричит о каждом алерте, пользователь начинает их игнорировать, и однажды пропускает реальный инцидент. Я выявил этот риск заранее и заложил в интерфейс иерархию критичности, контекст срабатывания (почему сработал алерт и что с ним связано) и быстрые действия.' }
+      ],
+      resultsText: '**9 из 10 сценариев пройдены без подсказок**: участники тестов сами находили инцидент, понимали его причину и закрывали алерт.\n\n**SUS 78** по итогам юзабилити-тестов.\n\nОсновная работа шла с ноября 2021 по июнь 2022 года, затем продукт постепенно развивался до 2026 года. **Релиз мы ожидаем в 2027 году.**',
+      results: [{ v: '0 → 1', l: 'продукт с нуля: от концепции до реализации' }, { v: 'SUS 78', l: 'по итогам юзабилити-тестов' }, { v: '9 из 10', l: 'сценариев пройдены на тестах без подсказок' }]
+    },
+    en: {
+      industry: 'Cybersecurity', title: 'Agata SIEM: network and endpoint monitoring', role: 'Product Designer, partly Product Manager', dates: 'Since Nov 2021',
+      task: 'Aurum Tech builds information security products. The goal was to create a modern SIEM system that helps prevent cyberattacks and protects client businesses.',
+      resV: 'SUS 78', resL: 'in usability testing', tags: ['B2B', 'SIEM', 'Security'],
+      period: 'UX/UI, prototyping, research, product management', team: 'Agata SIEM', company: 'Aurum Tech is a startup that builds advanced information security solutions. Its main goal is to create a modern security information and event management (SIEM) system that helps prevent cyberattacks and reliably protects client businesses.', url: 'https://aurum-tech.ru/', urlLabel: 'aurum-tech.ru',
+      myRole: 'I built a SIEM system for network and endpoint monitoring from scratch, from concept to implementation. I shaped the product strategy with the founder and owned user research, UX/UI design, interface copy and the developer-facing design system.',
+      goal: 'Build a complex SIEM with a simple, approachable interface.',
+      challenge: 'We had no product managers, so I took ownership not only of design but also of product strategy and user research.',
+      problems_: [
+        { h: 'Huge data volume.', t: 'A SIEM collects a massive stream of events from many sources. Show everything, and users drown in noise. I defined which events to aggregate at the top level and which to move into drill-down, so the event stream doesn’t turn into noise and nothing important gets lost in grouping.' },
+        { h: 'Data density.', t: 'Security specialists love tables with dozens of columns, hotkeys and dense information. That conflicts with the goal of a simple interface. I resolved it with configurable columns and data grouped into widgets.' },
+        { h: 'Alert fatigue.', t: 'Most alerts turn out to be harmless. If the interface shouts equally loudly about every alert, users start ignoring them and eventually miss a real incident. I identified this risk early and built in a severity hierarchy, alert context (why it fired and what it relates to) and quick actions.' }
+      ],
+      resultsText: '**9 out of 10 scenarios completed without hints**: test participants found the incident, understood its cause and closed the alert on their own.\n\n**A SUS score of 78** in usability testing.\n\nThe main phase ran from November 2021 to June 2022, and the product kept evolving gradually through 2026. **We expect the release in 2027.**',
+      results: [{ v: '0 → 1', l: 'product from scratch: concept to implementation' }, { v: 'SUS 78', l: 'in usability testing' }, { v: '9 of 10', l: 'test scenarios completed without hints' }]
+    }
+  },
+  {
+    ru: {
+      industry: 'Мультимедиа', title: 'Movavi Video Suite: платформа для создания мультимедиа-контента', role: 'Продуктовый дизайнер, Middle → Senior', dates: 'июл 2017 — окт 2021',
+      task: 'Movavi разрабатывает приложения для обработки мультимедиа. Требовалось собрать платформу для создания мультимедиа-контента в одном пространстве.',
+      resV: '×5', resL: 'рост прибыли продукта и 1-е место в компании по прибыли с допродаж', resLShort: 'рост прибыли продукта за 2 года', tags: ['B2C', 'Desktop', 'Android'],
+      period: 'UX/UI, прототипирование, исследования, кастдев', team: 'Movavi Video Suite', url: 'https://www.movavi.com/', urlLabel: 'movavi.com',
+      qName: 'Денис Рублевский', qTitle: 'Head of Desktop Product Managers Movavi', qText: 'Мы с Никитой вместе работали над Movavi Video Suite в течении 4 лет, с обсуждения первого концепта. За это время бывали и форс-мажоры, но Никита всегда сохранял спокойствие, что положительно сказывалось на всей команде. Критику он принимал без обид и уже через неделю приносил исправленные макеты, поэтому Suite быстро становился удобнее для пользователей, что сказалось на ретеншне и росте прибыли. Если Никита взялся за задачу, она будет выполнена.',
+      company: 'Movavi (в России с сентября 2024 года работает под брендом «Мовавика») — это международная ИТ-компания, которая разрабатывает программное обеспечение для обработки фото, видео, звука и записи экрана.',
+      myRole: 'Занимался созданием от концепции до реализации продуктов под несколько платформ (Windows, MacOS, Android). В мои обязанности входили UX/UI-дизайн, исследования, пользовательское тестирование и работа с метриками. Я тесно сотрудничал с арт-директором по вопросам концепции бренда и работал с веб-дизайнером над разработкой вебвьюшного интерфейса.',
+      goal: 'Сделать из бандла с приложениями Movavi полноценный продукт — платформу, позволяющую решать все мультимедиа задачи пользователя в одном пространстве с помощью приложений Movavi; и увеличить прибыль компании.',
+      challenge: 'Я пришёл в проект из веб-дизайна, а здесь нужно было с нуля собрать новый десктопный продукт. За первые месяцы освоил продуктовый подход, дизайн-системы, Scrum, десктопную разработку и кастдев — и сразу применял их в работе над Video Suite.',
+      problems_: [
+        { h: 'Высокие ожидания руководства.', t: 'На продукт делали большую ставку. Я презентовал идеи и макеты топ-менеджменту и защищал дизайн-решения на плановых созвонах.' },
+        { h: 'Расширяющийся ассортимент услуг.', t: 'Постоянно растущий ассортимент услуг компании требовал разработки гибкой системы, которая позволяла бы добавлять новые услуги и товары без минорных апдейтов приложения. Работая вместе с веб-дизайнером мы пришли к использованию WebView компонента, с помощью которого получилось незамедлительно отображать обновляемый контент внутри программы (каталог программ, магазин эффектов, онлайн-курсы и так далее).' },
+        { h: 'Внезапный ребрендинг.', t: 'В середине работы над продуктом начался ребрендинг компании. Это привело к разработке новой дизайн-системы совместно с другими дизайнерами для всех продуктов компании. Регулярные синхи с дизайнерами и ревью результатов друг друга позволили реализовать ДС и обновить интерфейс Video Suite, уложившись в сроки.' },
+        { h: 'Какие продукты рекомендовать.', t: 'Блок «Рекомендуем» в лаунчере показывал список самых продаваемых программ. Я предположил, что рекомендации по сценарию пользователя сработают лучше: записал экран — предложить видеоредактор, конвертировал видео — предложить пакет эффектов. Проверили гипотезу A/B-тестом: общий список против рекомендаций по последнему действию. Смотрели на CTR блока и конверсию в покупку дополнительного продукта. Сценарные рекомендации конвертировали лучше и стали основным вариантом блока.' }
+      ],
+      resultsText: 'Video Suite стал точкой входа во все продукты Movavi: пользователь приходил за одной задачей, а в интерфейсе видел программы, эффекты, онлайн-курсы и продукты партнёров для соседних задач. Каталог и магазин мы вынесли в WebView, поэтому новые предложения появлялись без обновления приложения. Гипотезы о допродажах я проверял A/B-тестами — например, рекомендации по сценарию пользователя в блоке «Рекомендуем». **За 2 года прибыль продукта выросла в 5 раз**: Video Suite стал №2 в компании по прибыли с продаж и №1 по допродажам доп. контента.\n\nПерестроил интерфейс под реальные сценарии работы с мультимедиа — **ретеншн вырос на 20%**.\n\nРазработал **визуальный стиль компании и дизайн-системы продуктов**.',
+      results: [{ v: '×5', l: 'рост прибыли Movavi Video Suite' }, { v: '№1', l: 'в компании по прибыли с допродаж' }, { v: '+20%', l: 'ретеншн после обновления интерфейса' }]
+    },
+    en: {
+      industry: 'Multimedia', title: 'Movavi Video Suite: a platform for multimedia content creation', role: 'Product Designer, Middle → Senior', dates: 'Jul 2017 — Oct 2021',
+      task: 'Movavi builds multimedia editing apps. The goal was to create a platform for producing multimedia content in one place.',
+      resV: '×5', resL: 'growth in product profit and #1 in the company for upsell profit', resLShort: 'product profit growth in 2 years', tags: ['B2C', 'Desktop', 'Android'],
+      period: 'UX/UI, prototyping, research, customer development', team: 'Movavi Video Suite', url: 'https://www.movavi.com/', urlLabel: 'movavi.com',
+      qName: 'Denis Rublevsky', qTitle: 'Head of Desktop Product Managers, Movavi', qText: 'Nikita and I worked together on Movavi Video Suite for four years, starting with the very first concept discussions. We had our share of emergencies, but Nikita always stayed calm, and that had a positive effect on the whole team. He took criticism in stride and came back with revised mockups within a week, so Video Suite quickly became easier to use, which showed in retention and profit growth. If Nikita takes on a task, it gets done.',
+      company: 'Movavi (operating in Russia as Movavika since September 2024) is an international software company that builds apps for photo, video and audio editing, as well as screen recording.',
+      myRole: 'I took products from concept to implementation across several platforms (Windows, macOS and Android). My responsibilities included UX/UI design, research, user testing and working with metrics. I worked closely with the art director on the brand concept and with a web designer on the WebView-based interface.',
+      goal: 'Turn a bundle of Movavi apps into a complete product — a platform where users can handle all their multimedia tasks in one place with Movavi apps — and grow company profit.',
+      challenge: 'I came to the project from web design, and the task was to build a new desktop product from scratch. In the first months I mastered the product approach, design systems, Scrum, desktop development and customer development, and applied them straight away to Video Suite.',
+      problems_: [
+        { h: 'High expectations from leadership.', t: 'The company placed a big bet on the product. I presented ideas and mockups to senior executives and defended design decisions in scheduled calls.' },
+        { h: 'A growing range of services.', t: 'The company’s constantly expanding catalog called for a flexible system that could add new services and products without shipping minor app updates. Working with a web designer, we settled on a WebView component, which let us instantly display updated content inside the app (the app catalog, effects store, online courses and more).' },
+        { h: 'Sudden rebranding.', t: 'Midway through the project, the company began a rebrand. Together with other designers, I built a new design system for all of the company’s products. Regular syncs and peer reviews let us ship the design system and update the Video Suite interface on schedule.' },
+        { h: 'What to recommend.', t: 'The “Recommended” block in the launcher showed a list of best-selling apps. My hypothesis was that recommendations based on the user’s scenario would work better: recorded the screen — suggest the video editor; converted a video — suggest an effects pack. We ran an A/B test: the generic list versus recommendations based on the last action, tracking the block’s CTR and conversion to an add-on purchase. Scenario-based recommendations converted better and became the default for the block.' }
+      ],
+      resultsText: 'Video Suite became the entry point to all Movavi products: users came for one task and found apps, effects, online courses and partner products for related tasks right in the interface. We moved the catalog and store into WebView, so new offers appeared without an app update. I validated upsell hypotheses with A/B tests, such as scenario-based recommendations in the “Recommended” block. **Within 2 years product profit grew fivefold**: Video Suite became #2 in the company for sales profit and #1 for upsell of add-on content.\n\nRebuilt the interface around real multimedia workflows — **retention up 20%**.\n\nDesigned **the company’s visual style and the product design systems**.',
+      results: [{ v: '×5', l: 'Movavi Video Suite profit growth' }, { v: '#1', l: 'in the company for upsell profit' }, { v: '+20%', l: 'retention after the interface redesign' }]
+    }
+  },
+  {
+    ru: {
+      industry: 'Ритейл', title: 'Мобильное приложение с программой лояльности Globus', role: 'Продуктовый дизайнер', dates: 'апр 2022 — июн 2022',
+      task: 'Требовалось с нуля разработать мобильное приложение с персональными скидками и акциями для сотрудников компании',
+      resV: '90%', resL: 'респондентов прошли ключевой сценарий, SUS 80', resLShort: 'прошли ключевой сценарий', tags: ['B2E', 'iOS', 'Android'],
+      period: 'UX/UI, прототипирование, исследования, тестирование пользователей', team: 'Globus · фриланс',
+      company: 'Компания разрабатывает цифровые инструменты, которые позволяют снизить операционные расходы, увеличить прибыль и повысить эффективность работы клиентов',
+      myRole: 'Я был ведущим дизайнером продукта, исследователем, и редактором. В мои обязанности входили разработка пользовательского интерфейса, редактирование текста, исследования и тестирование на пользователях. Я тесно коммуницировал с продакт-менеджером и разработчиком для прозрачности и соблюдения бюджета и сроков.',
+      goal: 'Разработка с нуля мобильного приложения с персональными скидками и акциями для пользования сотрудниками компании.',
+      challenge: 'Будучи дизайнером веб- и десктоп-продуктов, потребовалось в сжатые сроки освоить Android/IOS гайдлайны и поработать над мобильным приложением, учитывая опыт взаимодействия мобильных пользователей.',
+      problems_: [
+        { h: 'Сжатые сроки.', t: 'У нас было всего 3 месяца на исследование, создание прототипа и тестирование. Чтобы уложиться в сжатые сроки, я помог составить подробную роадмапу, разделить задачи на спринты и запланировал частые синхи с продукт-менеджером и разработчиком. Это позволило нам уложиться в сроки реализации проекта.' }
+      ],
+      resultsText: '**90%** — доля участников, которые без подсказок нашли акцию, добавили её и показали карту на кассе.\n\n**SUS 80** по итогам юзабилити-тестов.\n\nНесмотря на кратчайшие сроки **проект был завершён в срок**.',
+      results: [{ v: '3 мес.', l: 'на исследование, прототип и тестирование' }, { v: '90%', l: 'участников прошли ключевой сценарий без подсказок' }, { v: '0 → 1', l: 'мобильное приложение с нуля' }]
+    },
+    en: {
+      industry: 'Retail', title: 'Globus loyalty program mobile app', role: 'Product Designer', dates: 'Apr 2022 — Jun 2022',
+      task: 'Build a mobile app from scratch that offers employees personalized discounts and promotions',
+      resV: '90%', resL: 'of respondents completed the key scenario, SUS 80', resLShort: 'completed the key scenario', tags: ['B2E', 'iOS', 'Android'],
+      period: 'UX/UI, prototyping, research, user testing', team: 'Globus · freelance',
+      company: 'The company builds digital tools that help clients cut operating costs, grow profits and work more efficiently',
+      myRole: 'I was the lead product designer, researcher and editor. My responsibilities included UI design, copy editing, research and user testing. I worked closely with the product manager and the developer to keep the work transparent, on budget and on schedule.',
+      goal: 'Build a mobile app from scratch that offers company employees personalized discounts and promotions.',
+      challenge: 'Coming from web and desktop products, I had to master the Android and iOS guidelines on a tight schedule and design a mobile app around how people actually use their phones.',
+      problems_: [
+        { h: 'Tight deadlines.', t: 'We had only three months for research, prototyping and testing. To meet the deadline, I helped build a detailed roadmap, split the work into sprints and scheduled frequent syncs with the product manager and the developer. This let us deliver the project on time.' }
+      ],
+      resultsText: '**90% of participants** found an offer, added it and showed their card at checkout without hints.\n\n**A SUS score of 80** in usability testing.\n\nDespite the extremely tight timeline, **we delivered the project on schedule**.',
+      results: [{ v: '3 mo.', l: 'for research, prototyping and testing' }, { v: '90%', l: 'of participants completed the key flow without hints' }, { v: '0 → 1', l: 'mobile app from scratch' }]
+    }
+  },
+  {
+    ru: {
+      industry: 'Авиация', title: 'Интранет-портал S7: 100+ модулей для 10 000+ сотрудников', role: 'Продуктовый дизайнер (Senior)', dates: 'апр 2023 — окт 2026',
+      task: 'S7 Techlab развивает внутренний корпоративный портал авиахолдинга S7 Group. Нужно было сделать портал из 100+ модулей понятным для 10 000+ сотрудников и масштабировать его дизайн-систему.',
+      resV: '−35%', resL: 'обращений в техподдержку после упрощения логики интерфейса', resLShort: 'обращений в техподдержку', tags: ['B2B', 'Web', 'Дизайн-система'],
+      period: 'Глубинные интервью, юзабилити-тесты, UX/UI, дизайн-системы, data-heavy UI', team: 'Интранет-портал S7',
+      company: 'S7 Techlab — ИТ-компания авиахолдинга S7 Group. Внутренний портал — рабочее пространство сотрудников.',
+      myRole: 'Развивал внутренний корпоративный портал и его дизайн-систему: проводил глубинные интервью и юзабилити-тесты, проектировал интерфейсы, собирал и масштабировал компоненты. Ввёл еженедельные ревью макетов с разработкой и аналитикой.',
+      goal: 'Сделать портал понятным для сотрудников: чтобы они быстрее доходили до цели и реже обращались в техподдержку.',
+      challenge: 'Портал объединяет больше 100 модулей с большим объёмом данных: таблицы, фильтры, виджеты. Менять его нужно было, не ломая привычные сценарии пользователей, и учитывать ограничения используемой разработчиками библиотеки компонентов.',
+      problems_: [
+        { h: 'Сотрудники не доходили до цели.', t: 'По итогам глубинных интервью спроектировал новый интерфейс портала: доля сотрудников, дошедших до целевого действия, выросла на 20%.' },
+        { h: 'Запутанная навигация.', t: 'Перестроил навигацию после юзабилити-тестов: время на типовые задачи сократилось на 25%.' },
+        { h: 'Нагрузка на техподдержку.', t: 'Упростил логику интерфейса: обращений в техподдержку на 35% меньше — сравнивал 3 месяца до и после релиза.' },
+        { h: 'Скорость проектирования.', t: 'Собрал и масштабировал дизайн-систему из 40+ компонентов: новые экраны проектируются в 3 раза быстрее. Еженедельные ревью с разработкой и аналитикой почти убрали правки после передачи макетов в разработку.' }
+      ],
+      resultsText: '**+20% сотрудников** доходят до целевого действия после редизайна по итогам глубинных интервью.\n\n**−25% времени** на типовые задачи после перестройки навигации.\n\n**−35% обращений в техподдержку** после упрощения логики интерфейса.\n\nДизайн-система из 40+ компонентов: **новые экраны проектируются в 3 раза быстрее**.',
+      results: [{ v: '−35%', l: 'обращений в техподдержку' }, { v: '+20%', l: 'сотрудников доходят до целевого действия' }, { v: '×3', l: 'быстрее проектирование на дизайн-системе' }]
+    },
+    en: {
+      industry: 'Aviation', title: 'S7 intranet portal: 100+ modules for 10,000+ employees', role: 'Senior Product Designer', dates: 'Apr 2023 — Oct 2026',
+      task: 'S7 Techlab evolves the corporate intranet of the S7 Group aviation holding. The goal was to make a portal of 100+ modules clear for 10,000+ employees and scale its design system.',
+      resV: '−35%', resL: 'support requests after simplifying the interaction logic', resLShort: 'support requests', tags: ['B2B', 'Web', 'Design system'],
+      period: 'In-depth interviews, usability testing, UX/UI, design systems, data-heavy UI', team: 'S7 intranet portal',
+      company: 'S7 Techlab is the IT company of the S7 Group aviation holding. The intranet is the internal workspace for employees.',
+      myRole: 'I evolved the corporate intranet and its design system: ran in-depth interviews and usability tests, designed interfaces, and built and scaled components. I also introduced weekly design reviews with developers and analysts.',
+      goal: 'Make the portal clear for employees, so they reach their goals faster and contact support less often.',
+      challenge: 'The portal combines more than 100 data-heavy modules: tables, filters, widgets. It had to change without breaking users’ familiar workflows, while respecting the limits of the component library the developers used.',
+      problems_: [
+        { h: 'Employees didn’t reach their goals.', t: 'Based on in-depth interviews, I redesigned the portal: the share of employees reaching the target action grew by 20%.' },
+        { h: 'Confusing navigation.', t: 'I rebuilt navigation after usability tests: time on typical tasks went down 25%.' },
+        { h: 'Support load.', t: 'I simplified the interaction logic: support requests dropped by 35%, comparing 3 months before and after release.' },
+        { h: 'Design speed.', t: 'I built and scaled a design system of 40+ components: new screens are designed 3× faster. Weekly reviews with developers and analysts almost eliminated post-handoff fixes.' }
+      ],
+      resultsText: '**+20% of employees** reach the target action after the redesign based on in-depth interviews.\n\n**−25% time** on typical tasks after the navigation rebuild.\n\n**−35% support requests** after simplifying the interaction logic.\n\nA design system of 40+ components: **new screens are designed 3× faster**.',
+      results: [{ v: '−35%', l: 'support requests' }, { v: '+20%', l: 'employees reach the target action' }, { v: '×3', l: 'faster screen design with the design system' }]
+    }
+  }
+];
+
+const NB_RE = /(?<=^|[\s(«"\u00A0])([а-яёА-ЯЁa-zA-Z]{1,3}|без|для|над|под|при|про|что|чтобы|как|или|если|когда|через|после|перед|между|из-за|около) +/g;
+const nb = (s) => s.replace(NB_RE, '$1\u00A0').replace(/\s+([—–])/g, '\u00A0$1').replace(/(^|[^\wа-яё])(\d+)\s+(?=[а-яёa-z%])/gi, '$1$2\u00A0');
+const deepNb = (v) => typeof v === 'string' ? nb(v) : Array.isArray(v) ? v.map(deepNb) : (v && typeof v === 'object') ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deepNb(x)])) : v;
+T.ru = deepNb(T.ru);
+CASES.forEach((c, i) => { CASES[i] = { ...c, ru: deepNb(c.ru) }; });
+SHOTS.forEach((s, i) => { SHOTS[i] = { ...s, ru: deepNb(s.ru) }; });
+
+const PX_COLORS = { r: '#FF3B1F', w: '#F2F0EE', k: '#5A5754' };
+const HERO_TOP = ['..rrrrrr..', '.rrrrrrrr.', '.rwwkkwwr.', '.rrrrrrrr.', '..rrrrrr..', '...wwww...', '..wwwwww..', '.w.wwww.w.', '...wwww...'];
+const HERO = [
+  HERO_TOP.concat(['..ww..ww..', '.ww....w..', '.w.....ww.']),
+  HERO_TOP.concat(['...ww.w...', '...www....', '....ww....']),
+  HERO_TOP.concat(['..ww..ww..', '.ww....ww.', '..........'])
+];
+const CRAWLER = [
+  ['...rr...', '..rrrr..', '.rwrrwr.', 'rrrrrrrr', '.k.kk.k.', 'k..kk..k'],
+  ['...rr...', '..rrrr..', '.rwrrwr.', 'rrrrrrrr', '.k.kk.k.', '.k....k.']
+];
+function PixelRun() {
+  const ref = React.useRef(null);
+  React.useEffect(() => {
+    const cv = ref.current; if (!cv) return;
+    const ctx = cv.getContext('2d');
+    const P = 5, reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 0, H = 0, raf, last = performance.now(), ex = null, jumpT = -1, t = 0;
+    const fit = () => {
+      const r = cv.parentElement.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+      W = r.width; H = r.height; cv.width = W * d; cv.height = H * d;
+      cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      ctx.setTransform(d, 0, 0, d, 0, 0); ctx.imageSmoothingEnabled = false;
+    };
+    const draw = (spr, x, y) => spr.forEach((row, j) => { for (let i = 0; i < row.length; i++) { const c = PX_COLORS[row[i]]; if (c) { ctx.fillStyle = c; ctx.fillRect(Math.round(x + i * P), Math.round(y + j * P), P, P); } } });
+    const ro = new ResizeObserver(fit); ro.observe(cv.parentElement); fit();
+    const tick = (now) => {
+      const dt = Math.max(0, Math.min(0.05, (now - last) / 1000)); last = now; t += dt;
+      ctx.clearRect(0, 0, W, H);
+      const ground = H * 0.62, hx = W * 0.3;
+      if (ex === null || ex < -60) ex = W + 40;
+      ex -= 150 * dt;
+      if (jumpT < 0 && ex - hx < 95 && ex > hx) jumpT = 0;
+      let hy = 0, frame = Math.abs(Math.floor(t * 8)) % 2;
+      if (jumpT >= 0) { jumpT += dt; const k = jumpT / 0.6; if (k >= 1) jumpT = -1; else { hy = -Math.sin(Math.PI * k) * 70; frame = 2; } }
+      ctx.fillStyle = 'rgba(242,240,238,.18)';
+      for (let x = 0; x < W; x += 10) ctx.fillRect(x, ground + 1, 5, 1);
+      draw(HERO[frame], hx, ground - 12 * P + hy);
+      draw(CRAWLER[Math.abs(Math.floor(t * 6)) % 2], ex, ground - 6 * P);
+      if (!reduce) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => { cancelAnimationFrame(raf); ro.disconnect(); };
+  }, []);
+  return React.createElement('canvas', { ref, 'aria-hidden': true, style: { position: 'absolute', inset: 0, display: 'block' } });
+}
+
+function NsHud() {
+  const [st, setSt] = React.useState({ p: 0, t: '' });
+  React.useEffect(() => {
+    const upd = () => {
+      const d = document.documentElement, max = Math.max(1, d.scrollHeight - innerHeight);
+      const t = new Date().toLocaleTimeString('en-GB', { timeZone: 'Asia/Novosibirsk', hour12: false });
+      setSt({ p: Math.round(scrollY / max * 100), t });
+    };
+    upd(); const id = setInterval(upd, 1000);
+    addEventListener('scroll', upd, { passive: true });
+    return () => { clearInterval(id); removeEventListener('scroll', upd); };
+  }, []);
+  const e = React.createElement, red = '#FF3B1F', mono = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
+  const corner = (pos, b) => e('span', { style: { position: 'absolute', width: 18, height: 18, ...pos, ...b } });
+  const L = '1px solid rgba(255,59,31,.45)';
+  const [wide, setWide] = React.useState(innerWidth >= 1100);
+  React.useEffect(() => { const f = () => setWide(innerWidth >= 1100); addEventListener('resize', f); return () => removeEventListener('resize', f); }, []);
+  return e('div', { 'aria-hidden': 'true', style: { position: 'fixed', inset: 0, zIndex: 45, pointerEvents: 'none' } },
+    e('div', { style: { position: 'absolute', inset: 0, background: 'repeating-linear-gradient(to bottom, rgba(255,255,255,.028) 0 1px, transparent 1px 3px)', mixBlendMode: 'overlay' } }),
+    wide && corner({ top: 12, left: 12 }, { borderTop: L, borderLeft: L }),
+    wide && corner({ top: 12, right: 12 }, { borderTop: L, borderRight: L }),
+    wide && corner({ bottom: 12, left: 12 }, { borderBottom: L, borderLeft: L }),
+    wide && corner({ bottom: 12, right: 12 }, { borderBottom: L, borderRight: L }),
+    wide && e('div', { 'data-ns-anim': '', style: { position: 'absolute', left: 38, bottom: 10, display: 'flex', alignItems: 'center', gap: 14, padding: '5px 10px', background: '#0A0A0A', border: '1px solid rgba(255,255,255,.12)', font: '500 10px ' + mono, letterSpacing: '.12em', textTransform: 'uppercase', color: '#77736F', animation: 'nsFlicker 6s steps(1,end) infinite' } },
+      e('span', { style: { color: red } }, 'SYS://NS'),
+      e('span', null, 'NSK ' + st.t),
+      e('span', null, 'SCR ' + String(st.p).padStart(3, '0') + '%')
+    )
+  );
+}
+
+// Типографика заголовков: короткие предлоги и союзы держатся со следующим словом, числа и слова через дефис не разрываются
+function nsTypo(t) {
+  return String(t || '')
+    .replace(/(^|[\s\u00A0(«"])((?:[A-Za-zА-Яа-яЁё]{1,3}|\d+))\s+/g, (m, a, w) => a + w + '\u00A0')
+    .replace(/(\d)\s(?=\d{3}\b)/g, '$1\u00A0')
+    .replace(/([A-Za-zА-Яа-яЁё0-9])-(?=[A-Za-zА-Яа-яЁё0-9])/g, '$1\u2011');
+}
+function nsGlitch(src, geo, key) {
+  const e = React.createElement;
+  const img = typeof src === 'function' ? src : (extra) => e('img', { src, alt: '', style: { position: 'absolute', display: 'block', objectFit: 'cover', objectPosition: 'center', maxWidth: 'none', ...geo, ...extra } });
+  return e('div', { key, 'aria-hidden': 'true', 'data-ns-anim': '', style: { position: 'absolute', inset: 0, pointerEvents: 'none', overflow: 'hidden' } },
+    e('div', { 'data-ns-anim': '', style: { position: 'absolute', inset: 0, animation: 'nsGlA .9s steps(1,end) 1 both, nsGlA .9s steps(1,end) 3.2s infinite', mixBlendMode: 'screen' } }, img({ opacity: .9 }), e('div', { style: { position: 'absolute', inset: 0, background: 'rgba(255,59,31,.55)', mixBlendMode: 'multiply' } })),
+    e('div', { 'data-ns-anim': '', style: { position: 'absolute', inset: 0, animation: 'nsGlB .9s steps(1,end) .05s 1 both, nsGlB .9s steps(1,end) 3.25s infinite', mixBlendMode: 'screen' } }, img({ opacity: .9 }), e('div', { style: { position: 'absolute', inset: 0, background: 'rgba(0,229,255,.45)', mixBlendMode: 'multiply' } })),
+    e('div', { 'data-ns-anim': '', style: { position: 'absolute', inset: 0, background: 'repeating-linear-gradient(to bottom, rgba(0,0,0,.35) 0 1px, transparent 1px 4px)', animation: 'nsGlBars .9s steps(2,end) 1 both' } })
+  );
+}
+
+// Номер счётчика Яндекс Метрики: metrika.yandex.ru → Добавить счётчик
+const METRIKA_ID = 114808185;
+function ymGoal(name, params) { try { if (METRIKA_ID && window.ym) window.ym(METRIKA_ID, 'reachGoal', name, params); } catch (e) {} }
+function initMetrika() {
+  if (!METRIKA_ID || window.ym) return;
+  (function (m, e, t, r, i, k, a) { m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); }; m[i].l = 1 * new Date(); k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a); })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114808185', 'ym');
+  window.ym(METRIKA_ID, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: 'dataLayer', referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
+}
+
+const CIS_LANGS = ['ru', 'uk', 'be', 'kk', 'ky', 'uz', 'tg', 'tk', 'hy', 'az', 'ka', 'ro-md'];
+const CIS_TZ = /^(Europe\/(Moscow|Kaliningrad|Samara|Volgograd|Kirov|Astrakhan|Saratov|Ulyanovsk|Simferopol|Minsk|Kiev|Kyiv|Chisinau)|Asia\/(Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr|Almaty|Qostanay|Aqtobe|Aqtau|Atyrau|Oral|Qyzylorda|Bishkek|Tashkent|Samarkand|Dushanbe|Ashgabat|Yerevan|Baku|Tbilisi))$/;
+function detectLang() {
+  try { const s = localStorage.getItem('ns-portfolio-lang'); if (s === 'ru' || s === 'en') return s; } catch (e) {}
+  try {
+    const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(l => String(l).toLowerCase());
+    if (langs.some(l => CIS_LANGS.includes(l) || CIS_LANGS.includes(l.split('-')[0]) || /-(ru|by|kz|kg|uz|tj|tm|am|az|md)$/.test(l))) return 'ru';
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    if (CIS_TZ.test(tz)) return 'ru';
+  } catch (e) {}
+  return 'en';
+}
+
+class Component extends DCLogic {
+  navCache = {};
+  measureNav = () => {
+    const row = document.querySelector('[data-case-nav]'); if (!row) return;
+    const tags = row.children[0], btns = row.children[1]; if (!tags || !btns) return;
+    const tw = [...tags.children].reduce((s, c) => s + c.getBoundingClientRect().width, 0) + Math.max(0, tags.children.length - 1) * 6;
+    const key = this.state.lang + ':' + btns.children.length;
+    const bw = btns.scrollWidth, mode = this.state.navMode || 'full';
+    const c = this.navCache[key] || (this.navCache[key] = {});
+    if (mode === 'full') c.full = bw;
+    if (mode === 'short') c.short = bw;
+    if (!c.full) return;
+    const avail = row.clientWidth - 12 - tw;
+    const short = c.short || c.full - btns.children.length * 46;
+    const narrow = document.documentElement.clientWidth < 620;
+    const want = narrow ? (row.clientWidth - 10 >= c.full ? 'wrap' : 'wrapShort') : avail >= c.full ? 'full' : avail >= short ? 'short' : row.clientWidth >= c.full ? 'wrap' : 'wrapShort';
+    if (want !== mode) this.setState({ navMode: want });
+  };
+  measureShots = () => {
+    const els = document.querySelectorAll('#shots [data-shot-text]');
+    if (els.length < 2) return;
+    const v = Math.round(Math.max(...[...els].slice(1).map(e => e.offsetHeight)));
+    if (v && Math.abs(v - (this.state.shotTH || 0)) > 1) this.setState({ shotTH: v });
+  };
+  hud = React.createElement(NsHud);
+  state = { lang: detectLang(), open: -1, wide: true };
+  panelEl = null;
+  modalEl = null;
+  modalRef = (el) => { this.modalEl = el; if (el) setTimeout(this.onModalScroll, 400); };
+  onModalScroll = () => {
+    const m = this.modalEl, c = this.carRef && this.carRef.current; if (!m || !c) return;
+    const show = c.parentElement.getBoundingClientRect().bottom > window.innerHeight - 40;
+    if (show !== !!this.state.toDesc) this.setState({ toDesc: show });
+  };
+  toDesc = (e) => {
+    e.stopPropagation();
+    const m = this.modalEl, c = this.carRef && this.carRef.current; if (!m || !c) return;
+    m.scrollTo({ top: m.scrollTop + c.parentElement.getBoundingClientRect().bottom - 64, behavior: 'smooth' });
+  };
+  panelRef = (el) => {
+    this.panelEl = el;
+    if (el) this.animatePanel(el);
+  };
+  animatePanel(el) {
+    el.style.opacity = '0'; el.style.transform = 'translateY(24px)';
+    if (el.parentElement) el.parentElement.scrollTop = 0;
+    if (this.carRef.current) this.carRef.current.scrollLeft = 0;
+    if (this.state.carIdx) this.setState({ carIdx: 0 });
+    requestAnimationFrame(() => requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'none'; }));
+    setTimeout(() => { el.style.opacity = '1'; el.style.transform = 'none'; }, 400);
+  }
+  heroGrid = React.createRef();
+  titleRef = React.createRef();
+  fitTitle = () => {
+    const t = this.titleRef.current, g = this.heroGrid.current;
+    if (!t || !g || !g.children.length) return;
+    const kids = [...g.children], a = kids[0].getBoundingClientRect();
+    const row = kids.filter(k => k.getBoundingClientRect().top === a.top);
+    const b = row[row.length - 1].getBoundingClientRect();
+    const h1 = t.parentElement;
+    for (let k = 0; k < 3; k++) {
+      const cur = parseFloat(getComputedStyle(h1).fontSize), w = t.offsetWidth;
+      const target = b.right - a.left + 0.06 * cur;
+      if (w > 0 && target > 0) h1.style.fontSize = (cur * target / w) + 'px';
+    }
+    h1.style.visibility = 'visible';
+  };
+  pixelRun = React.createElement(PixelRun);
+
+  componentDidMount() {
+    initMetrika();
+    // Всегда открываем сайт на первом экране: без восстановления прокрутки и якоря из адреса
+    try {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      const toTop = () => window.scrollTo(0, 0);
+      toTop(); requestAnimationFrame(toTop); setTimeout(toTop, 300); window.addEventListener('load', toTop, { once: true });
+    } catch (e) {}
+    const lang = this.props.defaultLang && this.props.defaultLang !== 'auto' ? this.props.defaultLang : detectLang();
+    this.setState({ lang, wide: window.innerWidth >= 720, vw: window.innerWidth, cw: document.documentElement.clientWidth });
+    document.documentElement.lang = lang;
+    this.onResize = () => this.setState({ wide: window.innerWidth >= 720, vw: window.innerWidth, cw: document.documentElement.clientWidth });
+    this.onKey = (e) => { if (this.state.shot) { const n = this.state.shot.length, i = this.state.shotI || 0; if (e.key === 'Escape') this.setState({ shot: '', shotI: 0 }); else if (e.key === 'ArrowRight' && n > 1) this.setState({ shotI: (i + 1) % n }); else if (e.key === 'ArrowLeft' && n > 1) this.setState({ shotI: (i - 1 + n) % n }); return; } if (this.state.lb) { if (e.key === 'Escape') this.setState({ lb: false }); else if (e.key === 'ArrowRight') this.carGo(1); else if (e.key === 'ArrowLeft') this.carGo(-1); return; } if (e.key === 'Escape' && this.state.open >= 0) this.close(); };
+    window.addEventListener('resize', this.onResize);
+    this.onCasesResize = () => setTimeout(this.casesCheck, 60);
+    window.addEventListener('resize', this.onCasesResize); setTimeout(this.casesCheck, 400);
+    window.addEventListener('keydown', this.onKey);
+    if (this.heroGrid.current && 'ResizeObserver' in window) {
+      this.titleRO = new ResizeObserver(() => this.fitTitle());
+      this.titleRO.observe(this.heroGrid.current);
+      this.fitTitle(); setTimeout(this.fitTitle, 300);
+      if (document.fonts) {
+        document.fonts.ready.then(() => this.fitTitle());
+        document.fonts.addEventListener && document.fonts.addEventListener('loadingdone', () => this.fitTitle());
+        document.fonts.load('600 100px "Space Grotesk"', 'Привет').then(() => this.fitTitle()).catch(() => {});
+      }
+      this.gridRO = new ResizeObserver(() => {
+        const g = this.heroGrid.current; if (!g) return;
+        const n = getComputedStyle(g).gridTemplateColumns.split(' ').filter(Boolean).length;
+        if ((n === 2) !== this.state.gap4) this.setState({ gap4: n === 2 });
+      });
+      this.gridRO.observe(this.heroGrid.current);
+    }
+    this.setupReveal();
+    this.onToWork = () => {
+      const s = document.querySelector('#cases h2') || document.getElementById('cases'); if (!s) return;
+      const show = s.getBoundingClientRect().top > window.innerHeight - 24;
+      if (show !== !!this.state.toWork) this.setState({ toWork: show });
+    };
+    window.addEventListener('scroll', this.onToWork, { passive: true });
+    window.addEventListener('resize', this.onToWork);
+    setTimeout(this.onToWork, 300);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onToWork);
+    window.removeEventListener('resize', this.onToWork);
+    window.removeEventListener('resize', this.onResize);
+    window.removeEventListener('resize', this.onCasesResize);
+    window.removeEventListener('keydown', this.onKey);
+    this.io && this.io.disconnect();
+    this.gridRO && this.gridRO.disconnect();
+    this.titleRO && this.titleRO.disconnect();
+    document.body.style.overflow = '';
+  }
+  componentDidUpdate(_, prev) {
+    requestAnimationFrame(this.measureNav);
+    requestAnimationFrame(this.measureShots);
+    requestAnimationFrame(this.fitTitle);
+    if (prev.lang !== this.state.lang) { setTimeout(this.fitTitle, 150); setTimeout(this.fitTitle, 600); }
+    if (this.state.open >= 0 && prev.open !== this.state.open) {
+      const el = this.panelEl;
+      if (el && prev.open >= 0) {
+        this.animatePanel(el);
+      }
+    }
+    if (prev.lang !== this.state.lang) document.documentElement.lang = this.state.lang;
+  }
+  setupReveal() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || this.props.animations === false || !('IntersectionObserver' in window)) return;
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          const el = en.target;
+          el.style.opacity = '1'; el.style.translate = '0 0';
+          this.io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach((el, i) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) return;
+      el.style.opacity = '0'; el.style.translate = '0 28px';
+      const base = el.style.transition ? el.style.transition + ',' : '';
+      el.style.transition = base + 'opacity .7s cubic-bezier(.2,.7,.2,1), translate .7s cubic-bezier(.2,.7,.2,1)';
+      this.io.observe(el);
+    });
+  }
+  setLang(lang) {
+    ymGoal('lang_switch', { lang });
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+    try { localStorage.setItem('ns-portfolio-lang', lang); } catch (e) {}
+  }
+  goCase(i) {
+    ymGoal('case_open', { case: i + 1 });
+    this.setState({ open: i, carIdx: 0, toDesc: false }, () => {
+      if (this.modalEl) this.modalEl.scrollTo({ top: 0, behavior: 'auto' });
+      const c = this.carRef && this.carRef.current; if (c) c.scrollLeft = 0;
+      setTimeout(this.onModalScroll, 50);
+    });
+  }
+  openCase(i) {
+    ymGoal('case_open', { case: i + 1 }); this.setState({ open: i }); document.body.style.overflow = 'hidden'; setTimeout(this.onModalScroll, 450); }
+  close = () => { this.setState({ open: -1, lb: false }); document.body.style.overflow = ''; };
+
+  casesRef = React.createRef();
+  casesCols(cw) { const pad = Math.min(48, Math.max(16, cw * .04)), gap = Math.min(24, Math.max(16, cw * .02)), inner = Math.min(cw, 1440) - pad * 2; if (cw >= 1080) return 3; return Math.max(1, Math.min(2, Math.floor((inner + gap) / (340 + gap)))); }
+  casesCheck = () => {
+    const el = this.casesRef.current; if (!el) return;
+    const cards = el.querySelectorAll('article'), card = cards[0]; const gap = parseFloat(getComputedStyle(el).columnGap) || 16;
+    const step = card ? card.offsetWidth + gap : el.clientWidth;
+    const idx = Math.round(el.scrollLeft / Math.max(1, step)), vis = Math.max(1, Math.floor((el.clientWidth - 16 + gap + 2) / Math.max(1, step)));
+    const a = idx <= 0, b = idx + vis >= cards.length;
+    if (a !== this.state.cStart || b !== this.state.cEnd || idx !== this.state.cIdx || vis !== this.state.cVis) this.setState({ cStart: a, cEnd: b, cIdx: idx, cVis: vis });
+  };
+  casesGo = (d) => {
+    const el = this.casesRef.current; if (!el) return;
+    const card = el.querySelector('article'); const gap = parseFloat(getComputedStyle(el).columnGap) || 16;
+    const step = card ? card.getBoundingClientRect().width + gap : el.clientWidth;
+    el.scrollBy({ left: d * step, behavior: 'smooth' });
+  };
+  carRef = React.createRef();
+  onCarScroll = (e) => {
+    const el = e.currentTarget, i = Math.round(el.scrollLeft / Math.max(1, el.clientWidth));
+    if (i !== this.state.carIdx) this.setState({ carIdx: i });
+  };
+  carGo = (d) => {
+    const el = this.carRef.current; if (!el) return;
+    const n = el.children.length, i = ((this.state.carIdx || 0) + d + n) % n;
+    el.scrollLeft = i * el.clientWidth;
+    if (i !== this.state.carIdx) this.setState({ carIdx: i });
+  };
+  getSlides() {
+    const own = CASE_IMAGES[this.state.open] || [], imgs = own.length ? own : (CASE_GALLERY[this.state.open] || []), before = CASE_BEFORE[this.state.open];
+    const list = imgs.length ? (before ? [before].concat(imgs) : imgs) : [null, null, null];
+    return list.map((src, k) => ({ src: src || '', empty: !src, n: '0' + (k + 1), tag: before ? (k === 0 ? 'before' : 'after') : '' }));
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const slides = this.getSlides();
+    const carIdx = Math.min(this.state.carIdx || 0, slides.length - 1);
+    const _cw = this.state.cw || this.state.vw || 1280, _cc = this.casesCols(_cw), _pad = Math.min(48, Math.max(16, _cw * .04)), _gap = Math.min(24, Math.max(16, _cw * .02)), _in = Math.min(_cw, 1440) - _pad * 2;
+    const _cardW = _cc >= 3 ? (_in - 2 * _gap) / 3 : _cc === 2 ? (_in - _gap) / 2 : _in * .86;
+    const resLFit = (L) => { const fs = Math.min(48, Math.max(36, _cw * .034)), vw = String(L.resV || '').length * fs * .6, tw = _cardW - 2 * Math.min(24, Math.max(18, _cw * .02)) - vw - 12, cpl = Math.max(8, Math.floor(tw / 7.9)); return L.resLShort && String(L.resL || '').length > cpl * 1.75 ? L.resLShort : L.resL; };
+    const cases = CASES.map((c, i) => ({
+      ...c[lang], titleView: nsTypo(c[lang].title), resLView: resLFit(c[lang]), task: String(c[lang].task || '').replace(/\.\s*$/, ''), num: '0' + (CASE_ORDER.indexOf(i) + 1), coverZoom: i === 0 ? (CASE_IMAGES[i] || [])[0] : '', coverPlain: i !== 0 && i !== 2 ? (CASE_IMAGES[i] || [])[0] : '', cover: (CASE_IMAGES[i] || [])[0] || '', noCover: !(CASE_IMAGES[i] || [])[0],
+      open: () => this.openCase(i),
+      enter: () => this.setState({ hovCase: i }), leave: () => this.state.hovCase === i && this.setState({ hovCase: -1 }),
+      imgScale: i === 1 ? 1.12 : 1, imgShift: i === 1 ? '2%' : '0', dim: 0,
+      coverPos: i === 1 ? 'right center' : 'center',
+      coverPhones: i === 2 ? [{ src: 'assets/globus/4.webp', h: '92%', y: '6%' }, { src: 'assets/globus/2.webp', h: '104%', y: '0' }, { src: 'assets/globus/6.webp', h: '92%', y: '6%' }] : null,
+      phoneBg: i === 2 ? 'assets/globus/2.webp' : '',
+      glitch: this.state.hovCase === i && i === 2 ? nsGlitch((extra) => React.createElement('div', { style: { position: 'absolute', inset: 0, ...extra } },
+        React.createElement('img', { src: 'assets/globus/2.webp', alt: '', style: { position: 'absolute', inset: '-15%', width: '130%', height: '130%', maxWidth: 'none', objectFit: 'cover', filter: 'blur(40px) saturate(1.1) brightness(1.7) contrast(.75)' } }),
+        React.createElement('div', { style: { position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '4%', padding: '7% 6% 0', transform: 'none' } },
+          [['4', '92%', '6%'], ['2', '104%', '0'], ['6', '92%', '6%']].map(([n, ht, y]) => React.createElement('img', { key: n, src: 'assets/globus/' + n + '.webp', alt: '', style: { height: ht, width: 'auto', maxWidth: '30%', objectFit: 'contain', display: 'block', borderRadius: 10, transform: 'translateY(' + y + ')' } })))), null, 'g2') : this.state.hovCase === i && i !== 2 && (CASE_IMAGES[i] || [])[0] ? nsGlitch((CASE_IMAGES[i] || [])[0], i === 0 ? { top: '-8%', left: '-10%', width: '120%', height: '116%', transform: 'none' } : { inset: 0, width: '100%', height: '100%', transform: 'none' }, 'g' + i) : null,
+      key: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.openCase(i); } }
+    }));
+    const cwS = this.state.cw || this.state.vw || 1280; const ccS = this.casesCols(cwS), bento = ccS >= 3;
+    const o = this.state.open;
+    const mc = o >= 0 ? cases[o] : cases[0];
+    const pos = Math.max(0, CASE_ORDER.indexOf(o));
+    const _hc = !!mc.challenge, _hp = !!(mc.problems_ && mc.problems_.length);
+    const _rl = String(mc.resultsText || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+    const m = { ...mc, resultsText: String(mc.resultsText || '').replace(/\*\*/g, ''), hasGallery: (CASE_IMAGES[o] || []).length > 0 || (CASE_GALLERY[o] || []).length > 0, resMulti: _rl.length > 1, resSingle: _rl.length <= 1, resList: _rl.map((text, i) => { const mm = /^([\s\S]*?)\*\*([\s\S]+?)\*\*([\s\S]*)$/.exec(text); const cl = (x) => String(x || '').replace(/\*\*/g, ''); return { n: '0' + (i + 1), text: cl(text), pre: mm ? cl(mm[1]) : cl(text), hl: mm ? mm[2] : '', post: mm ? cl(mm[3]) : '' }; }), hasProblems: _hp, nCh: '03', nPr: _hc ? '04' : '03', nRes: '0' + (3 + (_hc ? 1 : 0) + (_hp ? 1 : 0)), problemsList: (mc.problems_ || []).map((p, i) => typeof p === 'string' ? { n: '0' + (i + 1), h: '', text: p } : { n: '0' + (i + 1), h: p.h, text: p.t }) };
+    const colCount = this.state.wide ? (this.props.gridColumns ?? 12) : 4;
+    const red = '#FF3B1F', ink = '#0A0A0A', fg = '#F2F0EE';
+    return {
+      hud: this.hud, t, cases, m, modalOpen: o >= 0,
+      modalRef: this.modalRef, onModalScroll: this.onModalScroll, toDesc: this.toDesc, toDescShow: o >= 0 && !!this.state.toDesc, toWorkShow: !!this.state.toWork && o < 0,
+      wide: this.state.wide,
+      showGrid: this.props.showGrid ?? true,
+      openToWork: this.props.openToWork ?? true,
+      rowBg: (this.props.rowLines ?? true) ? 'linear-gradient(to bottom, rgba(255,255,255,.055) 1px, transparent 1px)' : 'none',
+      rowStep: (() => { const vw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, vw * 0.04)); return Math.max(24, (Math.min(vw, 1440) - pad * 2) / colCount); })(),
+      colCount, cols: Array.from({ length: colCount }, (_, i) => i),
+      goalTg: () => ymGoal('telegram_click'), goalCv: () => ymGoal('cv_download'),
+      ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * .04)); const gap = Math.min(24, Math.max(16, cw * .02)); const inner = Math.min(cw, 1440) - pad * 2; const cc = this.casesCols(cw); const wide = cc > 1;
+        return { contactMt: wide ? 32 : 0, contactCols: cc === 2 ? 'repeat(2,minmax(0,1fr))' : 'repeat(' + cc + ',minmax(0,1fr))', contactSpan: wide ? (cc === 3 ? '1 / span 1' : '1 / span 1') : '1 / -1', contactTextCol: wide ? (cc === 3 ? '2' : '2') : '1 / -1', contactBtnPb: cc === 3 ? 'calc(clamp(24px,3vw,40px) + 5px)' : 'clamp(24px,3vw,40px)', contactTgOrder: cc === 2 ? -1 : 0, contactTextLeft: cc === 2, contactTextRight: cc !== 2, contactBtnCols: cc === 3 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)', contactBtnCol: wide ? (cc === 3 ? '2 / span 2' : '2') : '1 / -1', contactH2: lang === 'ru' && cc === 3 ? Math.min(66, Math.min(68, Math.max(32, cw * .045))) + 'px' : 'clamp(32px,4.5vw,68px)', contactBtnBt: '0', contactTitleJc: 'flex-start', contactLabelMb: '0', contactTitleRow: 'auto', contactBtnPt: cc === 2 ? '0' : 'clamp(24px,3vw,40px)', contactTitleRow: cc === 2 ? 'span 2' : 'auto', contactBl: wide ? '1px solid rgba(255,255,255,.14)' : '0', contactBt: wide ? '0' : '1px solid rgba(255,255,255,.14)' }; })(),
+      ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * 0.04)); const inner = Math.min(cw, 1440); const colW = (inner - pad * 2) / colCount; return { colW, gridX: (cw - inner) / 2 + pad }; })(),
+      isRu: lang === 'ru', isEn: lang === 'en',
+      ruBg: lang === 'ru' ? red : 'transparent', ruFg: lang === 'ru' ? ink : fg,
+      enBg: lang === 'en' ? red : 'transparent', enFg: lang === 'en' ? ink : fg,
+      setRu: () => this.setLang('ru'), setEn: () => this.setLang('en'),
+      close: this.close,
+      stop: (e) => e.stopPropagation(),
+      next: () => this.goCase(CASE_ORDER[(pos + 1) % CASE_ORDER.length]),
+      prev: () => this.goCase(CASE_ORDER[Math.max(0, pos - 1)]),
+      navWrap: /wrap/i.test(this.state.navMode || '') ? 'wrap' : 'nowrap', navBtnsW: /wrap/i.test(this.state.navMode || '') ? '100%' : 'auto', navBtnFlex: /wrap/i.test(this.state.navMode || '') ? '1 1 0' : 'none', prevLabel: /short/i.test(this.state.navMode || '') ? t.prev.replace(/\s*(кейс|case)$/i, '') : t.prev, nextLabel: /short/i.test(this.state.navMode || '') ? t.next.replace(/\s*(кейс|case)$/i, '') : t.next,
+      aboutText: lang === 'ru' ? String(t.about).replace(/лет[\s\u00A0]+в[\s\u00A0]+B2C/, 'лет в\u00A0B2C') : t.about,
+      cvHref: (window.__resources && window.__resources[lang === 'ru' ? 'cv_ru' : 'cv_en']) || t.cvUrl,
+      hasPrev: pos > 0, casesView: CASE_ORDER.map(k => cases[k]),
+      casesRef: this.casesRef, onCasesScroll: this.casesCheck,
+      casesPrev: () => this.casesGo(-1), casesNext: () => this.casesGo(1),
+      casesPrevLabel: lang === 'ru' ? 'Предыдущие кейсы' : 'Previous cases', casesNextLabel: lang === 'ru' ? 'Следующие кейсы' : 'Next cases',
+      ...(() => { const cc = this.casesCols(cwS), car = cc >= 3; return {
+        casesPrevShow: car && !(this.state.cStart ?? true), casesNextShow: car && !this.state.cEnd,
+        casesFlow: car ? 'column' : 'row', casesTplCols: car ? 'none' : 'repeat(' + cc + ',minmax(0,1fr))', casesOverflow: car ? 'auto' : 'visible', casesOverflowY: car ? 'hidden' : 'visible', casesSnap: car ? 'x mandatory' : 'none',
+        caseColW: cc >= 3 ? 'calc((100% - 2 * clamp(16px,2vw,24px)) / 3)' : car ? '86%' : 'auto' }; })(),
+      panelRef: this.panelRef,
+      casesHeadCols: 'repeat(' + this.casesCols(cwS) + ',minmax(0,1fr))',
+      shotHeadCols: 'repeat(' + ccS + ',minmax(0,1fr))',
+      shotCols: bento ? 'repeat(3,minmax(0,1fr))' : (cwS >= 640 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)'),
+      shots: SHOTS.map((s, i) => ({ ...s[lang], text: String((cwS < 640 && s[lang].textShort) || s[lang].text || '').replace(/\.\s*$/, ''), src: s.src, empty: !s.src, open: () => { if (!s.src) return; ymGoal('shot_open', { shot: s.en.kind }); this.setState({ shot: s.imgs || [s.src], shotI: 0 }); },
+        key: (e) => { if (s.src && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.setState({ shot: s.imgs || [s.src], shotI: 0 }); } },
+        enter: () => this.setState({ hovShot: i }), leave: () => this.state.hovShot === i && this.setState({ hovShot: -1 }),
+        meta: [s[lang].kind].concat(s[lang].tags || []).join(' · '), multi: !!(s.imgs && s.imgs.length > 1), count: s.imgs ? s.imgs.length : 1,
+        gc: bento ? (i === 0 ? '1 / span 2' : '3') : (i === 0 && cwS >= 640 ? '1 / -1' : 'auto'), ar: bento ? (i === 0 ? 'auto' : '4/3') : '4/3', fit: 'cover', fill: false, ipos: 'absolute', ih: '100%', gr: bento ? (i === 0 ? '1 / span 2' : String(i)) : 'auto', tmh: bento && i === 0 && this.state.shotTH ? this.state.shotTH + 'px' : '0px',
+        bc: this.state.hovShot === i ? '#FF3B1F' : 'rgba(255,255,255,.16)', sh: this.state.hovShot === i ? '6px 6px 0 #FF3B1F' : 'none', tr: this.state.hovShot === i ? 'translate(-6px,-6px)' : 'none',
+        cursor: s.src ? 'zoom-in' : 'default', iconOp: this.state.hovShot === i ? 1 : 0, imgScale: 1, dim: 0, glitch: this.state.hovShot === i && s.src ? nsGlitch(s.src, { inset: 0, width: '100%', height: '100%', transform: 'none' }, 's' + i) : null, iconY: this.state.hovShot === i ? '0' : '6px' })),
+      shotMulti: !!(this.state.shot && this.state.shot.length > 1), shotCount: this.state.shot ? ((this.state.shotI || 0) + 1) + ' / ' + this.state.shot.length : '',
+      shotPrev: (e) => { e.stopPropagation(); const n = this.state.shot.length; this.setState({ shotI: ((this.state.shotI || 0) - 1 + n) % n }); },
+      shotNext: (e) => { e.stopPropagation(); const n = this.state.shot.length; this.setState({ shotI: ((this.state.shotI || 0) + 1) % n }); },
+      shotShow: !!this.state.shot, shotImg: this.state.shot ? React.createElement('img', { key: this.state.shotI || 0, src: this.state.shot[this.state.shotI || 0], alt: '', style: { maxWidth: '100%', maxHeight: '100%', objectFit: 'contain', display: 'block' } }) : null, shotClose: () => this.setState({ shot: '', shotI: 0 }),
+      carRef: this.carRef, onCarScroll: this.onCarScroll, slides, multiSlides: slides.length > 1, casesTotal: String(CASE_ORDER.length).padStart(2, '0'), singleSlide: slides.length <= 1,
+      slideAspect: o === 1 ? '16/9' : o === 2 || o === 3 ? '4/3' : '2380/1547',
+      slideLabel: (slides[carIdx] && slides[carIdx].tag ? (slides[carIdx].tag === 'before' ? (lang === 'ru' ? 'Было' : 'Before') : (lang === 'ru' ? 'Стало' : 'After')) + ' · ' : '') + String(carIdx + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0'),
+      carPrev: () => this.carGo(-1), carNext: () => this.carGo(1),
+      lbShow: !!this.state.lb && o >= 0, lbImg: (slides[carIdx] && slides[carIdx].src) ? React.createElement('img', { src: slides[carIdx].src, alt: '', onClick: (e) => e.stopPropagation(), style: { maxWidth: '100%', maxHeight: '100%', objectFit: 'contain', display: 'block' } }) : null,
+      lbOpen: () => { if (slides[carIdx] && slides[carIdx].src) this.setState({ lb: true }); }, lbClose: () => this.setState({ lb: false }),
+      heroGrid: this.heroGrid, heroCols: 'repeat(' + this.casesCols(this.state.cw || this.state.vw || 1280) + ',minmax(0,1fr))', titleRef: this.titleRef, gap4: !!this.state.gap4, pixelRun: this.pixelRun,
+      pulseDot: React.createElement('span', { style: { width: 8, height: 8, borderRadius: '50%', background: red, display: 'inline-block', animation: 'nsPulse 2s infinite' } })
+    };
+  }
+}
+</script>
+</body>
+</html>
