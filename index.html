@@ -153,7 +153,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
           {{ c.glitch }}
           <sc-if value="{{ c.noCover }}" hint-placeholder-val="{{ true }}"><div aria-hidden="true" style="position:absolute;inset:0;display:grid;place-items:center;pointer-events:none"><span style="font-weight:600;font-size:clamp(56px,7vw,96px);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.3)">NDA</span></div></sc-if>
         </div>
-        <div style="padding:clamp(18px,2vw,24px);display:flex;flex-direction:column;gap:16px;flex:1">
+        <div style="padding:clamp(20px,2.5vw,32px);display:flex;flex-direction:column;gap:16px;flex:1">
           <div style="display:flex;flex-direction:column;gap:10px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#A6A29E">{{ c.industry }}</span><h3 style="margin:0;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.025em;text-wrap:pretty">{{ c.titleView }}</h3></div>
           <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;line-height:1.45">
             <div style="display:flex;flex-direction:column;gap:4px"><span style="font:500 12px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.roleLabel }}</span><span style="color:#C9C5C1">{{ c.role }}</span></div>
@@ -196,10 +196,10 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
           <div aria-hidden="true" style="position:absolute;inset:0;background:#0A0A0A;opacity:{{ s.dim }};transition:opacity .35s;pointer-events:none"></div>
           {{ s.glitch }}
           <sc-if value="{{ s.empty }}" hint-placeholder-val="{{ true }}"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#77736F;text-transform:uppercase;letter-spacing:.08em">{{ t.shotCover }}</span></sc-if>
-          <sc-if value="{{ s.multi }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;left:12px;bottom:12px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">1 / {{ s.count }}</span></sc-if>
-          <sc-if value="{{ s.src }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:grid;place-items:center;box-sizing:border-box;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:{{ s.iconOp }};transform:translateY({{ s.iconY }});transition:opacity .2s,transform .25s cubic-bezier(.2,.7,.2,1)">⤢</span></sc-if>
+          <sc-if value="{{ s.multi }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;left:14px;bottom:14px;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">1 / {{ s.count }}</span></sc-if>
+          <sc-if value="{{ s.src }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position:absolute;right:14px;bottom:14px;width:40px;height:40px;display:grid;place-items:center;box-sizing:border-box;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:{{ s.iconOp }};transform:translateY({{ s.iconY }});transition:opacity .2s,transform .25s cubic-bezier(.2,.7,.2,1)">⤢</span></sc-if>
         </div>
-        <div style="display:flex;flex-direction:column;gap:8px;padding:clamp(18px,2vw,24px);box-sizing:border-box;min-height:{{ s.tmh }}" data-shot-text="">
+        <div style="display:flex;flex-direction:column;gap:8px;padding:clamp(20px,2.5vw,32px);box-sizing:border-box;min-height:{{ s.tmh }}" data-shot-text="">
           <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#A6A29E">{{ s.meta }}</span>
           <h3 style="margin:0;font-weight:600;font-size:clamp(20px,1.8vw,24px);line-height:1.15;letter-spacing:-.02em;text-wrap:balance">{{ s.title }}</h3>
           <p style="margin:0;font-size:15px;line-height:1.5;color:#C9C5C1;text-wrap:pretty">{{ s.text }}</p>
@@ -211,18 +211,18 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
 
 <section id="contact" style="max-width:1440px;margin:0 auto;padding:clamp(40px,5.5vw,80px) clamp(16px,4vw,48px) clamp(32px,4vw,48px);scroll-margin-top:64px">
   <div data-reveal="" style="border:1px solid #FF3B1F;background:#0A0A0A;display:grid;grid-template-columns:{{ contactCols }};align-items:stretch">
-    <div style="display:flex;flex-direction:column;justify-content:{{ contactTitleJc }};gap:18px;grid-column:{{ contactSpan }};padding:clamp(24px,3vw,40px)">
+    <div style="display:flex;flex-direction:column;justify-content:{{ contactTitleJc }};gap:18px;grid-column:{{ contactSpan }};padding:clamp(20px,2.5vw,32px)">
       <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F;margin-bottom:{{ contactLabelMb }}">{{ t.contactLabel }}</span>
       <h2 style="margin:0;font-weight:600;font-size:{{ contactH2 }};line-height:.95;letter-spacing:-.045em;text-wrap:balance">{{ t.contactTitle }}</h2>
       <sc-if value="{{ contactTextLeft }}" hint-placeholder-val="{{ false }}"><p style="margin:auto 0 0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;color:#F2F0EE;text-wrap:wrap">{{ t.contactText }}</p></sc-if>
     </div>
     
-    <div style="grid-column:{{ contactBtnCol }};display:grid;grid-template-columns:{{ contactBtnCols }};align-self:stretch;align-content:end;gap:14px;padding:clamp(24px,3vw,40px);padding-bottom:{{ contactBtnPb }};border-left:{{ contactBl }};border-top:{{ contactBtnBt }}">
+    <div style="grid-column:{{ contactBtnCol }};display:grid;grid-template-columns:{{ contactBtnCols }};align-self:stretch;align-content:end;gap:14px;padding:clamp(20px,2.5vw,32px);padding-bottom:{{ contactBtnPb }};border-left:{{ contactBl }};border-top:{{ contactBtnBt }}">
       <sc-if value="{{ contactTextRight }}" hint-placeholder-val="{{ true }}"><p style="grid-column:1 / -1;order:-2;margin:0 0 10px;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;color:#F2F0EE;text-wrap:wrap">{{ t.contactText }}</p></sc-if>
-      <a onClick="{{ goalCv }}" href="{{ cvHref }}" download="{{ t.cvName }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;height:68px;box-sizing:border-box;padding:0 22px;border:1px solid #F2F0EE;font-weight:600;font-size:18px;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #FF3B1F;color:#F2F0EE">
+      <a onClick="{{ goalCv }}" href="{{ cvHref }}" download="{{ t.cvName }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;height:60px;box-sizing:border-box;padding:0 20px;background:#0A0A0A;color:#F2F0EE;font-weight:600;font-size:17px;border:1px solid #F2F0EE;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #FF3B1F;color:#F2F0EE">
         <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaCv }}</span><span style="font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E;white-space:nowrap;flex:none">PDF ↓</span>
       </a>
-      <a onClick="{{ goalTg }}" href="{{ t.contactHref }}" target="_blank" rel="noopener" style="order:{{ contactTgOrder }};display:flex;justify-content:space-between;align-items:center;gap:12px;height:68px;box-sizing:border-box;padding:0 22px;background:#FF3B1F;color:#0A0A0A;font-weight:600;font-size:18px;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #F2F0EE;color:#0A0A0A">
+      <a onClick="{{ goalTg }}" href="{{ t.contactHref }}" target="_blank" rel="noopener" style="order:{{ contactTgOrder }};display:flex;justify-content:space-between;align-items:center;gap:12px;height:60px;box-sizing:border-box;padding:0 20px;background:#FF3B1F;color:#0A0A0A;font-weight:600;font-size:17px;border:1px solid #FF3B1F;transition:transform .2s,box-shadow .2s" style-hover="transform:translate(-4px,-4px);box-shadow:4px 4px 0 #F2F0EE;color:#0A0A0A">
         <span style="min-width:0;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-wrap:balance">{{ t.ctaTg }}</span><span style="font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:nowrap;flex:none">{{ t.contactHandle }}</span>
       </a>
     </div>
@@ -242,7 +242,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
       <button type="button" onClick="{{ toDesc }}" style="position:fixed;left:50%;bottom:clamp(16px,3vw,28px);transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:10px;height:48px;box-sizing:border-box;padding:0 20px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#F2F0EE;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">{{ t.toDesc }}<span aria-hidden="true" style="color:#FF3B1F">↓</span></button>
     </sc-if>
     <div ref="{{ panelRef }}" onClick="{{ stop }}" style="max-width:1120px;margin:0 auto;background:#0E0E0E;border:1px solid #FF3B1F;box-shadow:10px 10px 0 #FF3B1F;opacity:0;transform:translateY(24px);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)">
-      <div style="position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(16px,3vw,28px);background:#0E0E0E;border-bottom:1px solid rgba(255,255,255,.12);font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em">
+      <div style="position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(20px,4vw,48px);background:#0E0E0E;border-bottom:1px solid rgba(255,255,255,.12);font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em">
         <span><span style="color:#FF3B1F">{{ m.num }}</span> / {{ casesTotal }} · {{ m.industry }}</span>
         <button onClick="{{ close }}" aria-label="{{ t.close }}" style="appearance:none;cursor:pointer;background:transparent;color:#F2F0EE;border:1px solid rgba(255,255,255,.3);padding:8px 12px;font:inherit;letter-spacing:inherit;transition:border-color .2s,color .2s" style-hover="border-color:#FF3B1F;color:#FF3B1F">{{ t.close }} ✕</button>
       </div>
@@ -261,7 +261,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
             </div>
           </sc-for>
         </div>
-        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;pointer-events:none">
+        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;pointer-events:none">
           <sc-if value="{{ multiSlides }}" hint-placeholder-val="{{ true }}"><span style="pointer-events:auto;font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:6px 9px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE">{{ slideLabel }}</span></sc-if><sc-if value="{{ singleSlide }}" hint-placeholder-val="{{ false }}"><span></span></sc-if>
           <div style="display:flex;gap:6px;pointer-events:auto">
             <button type="button" onClick="{{ lbOpen }}" aria-label="На весь экран" style="width:40px;height:40px;background:#0A0A0A;border:1px solid rgba(255,255,255,.25);color:#F2F0EE;font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;cursor:pointer;transition:background .15s,border-color .15s" style-hover="background:#FF3B1F;border-color:#FF3B1F;color:#0A0A0A">⤢</button>
@@ -271,18 +271,18 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
         </div>
       </div>
       </sc-if>
-      <div style="padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:clamp(28px,4vw,48px)">
+      <div style="padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)">
         <div style="display:flex;flex-direction:column;gap:20px">
           <h2 style="margin:0;font-weight:600;font-size:clamp(32px,4.4vw,60px);line-height:1;letter-spacing:-.04em;text-wrap:pretty;max-width:none;width:100%">{{ m.title }}</h2>
           <div style="display:flex;flex-wrap:wrap;gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)">
-            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.roleLabel }}</span><span>{{ m.role }}</span><sc-if value="{{ m.dates }}" hint-placeholder-val="{{ true }}"><span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ m.dates }}</span></sc-if></div>
-            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.periodLabel }}</span><span>{{ m.period }}</span></div>
-            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:14px 16px;display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.teamLabel }}</span><span>{{ m.team }}</span><sc-if value="{{ m.url }}" hint-placeholder-val="{{ false }}"><a href="{{ m.url }}" target="_blank" rel="noopener" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#FF3B1F;text-decoration:none;white-space:nowrap" style-hover="text-decoration:underline">{{ m.urlLabel }} ↗</a></sc-if></div>
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.roleLabel }}</span><span>{{ m.role }}</span><sc-if value="{{ m.dates }}" hint-placeholder-val="{{ true }}"><span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ m.dates }}</span></sc-if></div>
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.periodLabel }}</span><span>{{ m.period }}</span></div>
+            <div style="flex:1 1 200px;min-width:0;background:#0E0E0E;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:6px"><span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#77736F">{{ t.teamLabel }}</span><span>{{ m.team }}</span><sc-if value="{{ m.url }}" hint-placeholder-val="{{ false }}"><a href="{{ m.url }}" target="_blank" rel="noopener" style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#FF3B1F;text-decoration:none;white-space:nowrap" style-hover="text-decoration:underline">{{ m.urlLabel }} ↗</a></sc-if></div>
           </div>
         </div>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(max(calc((100% - 2px) / 3), min(100%, calc((602px - 100%) * 999))),1fr));gap:clamp(32px,4vw,48px) 1px">
-        <div style="grid-column:1 / -2;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);padding-right:clamp(16px,3vw,40px)">
+        <div style="grid-column:1 / -2;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);padding-right:clamp(16px,2vw,24px)">
           <div style="display:flex;flex-direction:column;gap:12px">
             <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">01 — {{ t.myRoleLabel }}</span>
             <p style="margin:0;font-size:17px;line-height:1.55;color:#DAD6D2;text-wrap:pretty">{{ m.myRole }}</p>
@@ -316,7 +316,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
           </div>
         </div>
           <sc-if value="{{ m.company }}" hint-placeholder-val="{{ false }}">
-            <aside style="grid-column:-2 / -1;align-self:start;display:flex;flex-direction:column;gap:12px;padding-left:16px;border-left:1px solid rgba(255,255,255,.12)">
+            <aside style="grid-column:-2 / -1;align-self:start;display:flex;flex-direction:column;gap:12px;padding-left:clamp(16px,2vw,24px);border-left:1px solid rgba(255,255,255,.12)">
               <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F">{{ t.companyLabel }}</span>
               <p style="margin:0;font-size:15px;line-height:1.6;color:#A6A29E;text-wrap:pretty">{{ m.company }}</p>
               <sc-if value="{{ m.qText }}" hint-placeholder-val="{{ false }}">
@@ -336,7 +336,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
         <div style="display:flex;flex-direction:column;gap:14px">
           <div style="display:flex;flex-wrap:wrap;gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)">
             <sc-for list="{{ m.results }}" as="r" hint-placeholder-count="3">
-              <div style="flex:1 1 220px;min-width:0;box-sizing:border-box;background:#0E0E0E;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:10px">
+              <div style="flex:1 1 220px;min-width:0;box-sizing:border-box;background:#0E0E0E;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:10px">
                 <span style="font-weight:600;font-size:clamp(36px,4vw,56px);line-height:1;letter-spacing:-.04em;color:#FF3B1F">{{ r.v }}</span>
                 <span style="font:500 13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#A6A29E">{{ r.l }}</span>
               </div>
@@ -396,7 +396,7 @@ const T = {
     status: 'Open to work', loc: 'Новосибирск · GMT+7 · удалённо',
     cvUrl: 'assets/cv-ru.pdf', cvName: 'Сапожников Никита — резюме продуктового дизайнера.pdf',
     aboutLabel: 'Обо мне', h1a: 'Привет, я Никита —', h1b: 'продуктовый дизайнер',
-    about: 'Я делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом.',
+    about: 'Делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом.',
     tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
     m1v: '−35%', m1l: 'обращений в техподдержку интранет-портала S7 после упрощения логики интерфейса',
     m2v: '×5', m2l: 'рост прибыли Movavi Video Suite и 1‑е место в компании по прибыли с допродаж за 2 года',
@@ -978,7 +978,7 @@ class Component extends DCLogic {
       colCount, cols: Array.from({ length: colCount }, (_, i) => i),
       goalTg: () => ymGoal('telegram_click'), goalCv: () => ymGoal('cv_download'),
       ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * .04)); const gap = Math.min(24, Math.max(16, cw * .02)); const inner = Math.min(cw, 1440) - pad * 2; const cc = this.casesCols(cw); const wide = cc > 1;
-        return { contactMt: wide ? 32 : 0, contactCols: cc === 2 ? 'repeat(2,minmax(0,1fr))' : 'repeat(' + cc + ',minmax(0,1fr))', contactSpan: wide ? (cc === 3 ? '1 / span 1' : '1 / span 1') : '1 / -1', contactTextCol: wide ? (cc === 3 ? '2' : '2') : '1 / -1', contactBtnPb: cc === 3 ? 'calc(clamp(24px,3vw,40px) + 5px)' : 'clamp(24px,3vw,40px)', contactTgOrder: cc === 2 ? -1 : 0, contactTextLeft: cc === 2, contactTextRight: cc !== 2, contactBtnCols: cc === 3 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)', contactBtnCol: wide ? (cc === 3 ? '2 / span 2' : '2') : '1 / -1', contactH2: lang === 'ru' && cc === 3 ? Math.min(66, Math.min(68, Math.max(32, cw * .045))) + 'px' : 'clamp(32px,4.5vw,68px)', contactBtnBt: '0', contactTitleJc: 'flex-start', contactLabelMb: '0', contactTitleRow: 'auto', contactBtnPt: cc === 2 ? '0' : 'clamp(24px,3vw,40px)', contactTitleRow: cc === 2 ? 'span 2' : 'auto', contactBl: wide ? '1px solid rgba(255,255,255,.14)' : '0', contactBt: wide ? '0' : '1px solid rgba(255,255,255,.14)' }; })(),
+        return { contactMt: wide ? 32 : 0, contactCols: cc === 2 ? 'repeat(2,minmax(0,1fr))' : 'repeat(' + cc + ',minmax(0,1fr))', contactSpan: wide ? (cc === 3 ? '1 / span 1' : '1 / span 1') : '1 / -1', contactTextCol: wide ? (cc === 3 ? '2' : '2') : '1 / -1', contactBtnPb: cc === 3 ? 'calc(clamp(20px,2.5vw,32px) + 5px)' : 'clamp(20px,2.5vw,32px)', contactTgOrder: cc === 2 ? -1 : 0, contactTextLeft: cc === 2, contactTextRight: cc !== 2, contactBtnCols: cc === 3 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)', contactBtnCol: wide ? (cc === 3 ? '2 / span 2' : '2') : '1 / -1', contactH2: lang === 'ru' && cc === 3 ? Math.min(66, Math.min(68, Math.max(32, cw * .045))) + 'px' : 'clamp(32px,4.5vw,68px)', contactBtnBt: '0', contactTitleJc: 'flex-start', contactLabelMb: '0', contactTitleRow: 'auto', contactBtnPt: cc === 2 ? '0' : 'clamp(20px,2.5vw,32px)', contactTitleRow: cc === 2 ? 'span 2' : 'auto', contactBl: wide ? '1px solid rgba(255,255,255,.14)' : '0', contactBt: wide ? '0' : '1px solid rgba(255,255,255,.14)' }; })(),
       ...(() => { const cw = this.state.cw || this.state.vw || 1280; const pad = Math.min(48, Math.max(16, cw * 0.04)); const inner = Math.min(cw, 1440); const colW = (inner - pad * 2) / colCount; return { colW, gridX: (cw - inner) / 2 + pad }; })(),
       isRu: lang === 'ru', isEn: lang === 'en',
       ruBg: lang === 'ru' ? red : 'transparent', ruFg: lang === 'ru' ? ink : fg,
