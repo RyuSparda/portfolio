@@ -213,7 +213,7 @@ html[lang="en"] [style*="text-wrap: pretty"]{text-wrap:wrap!important}
   <div data-reveal="" style="border:1px solid #FF3B1F;background:#0A0A0A;display:grid;grid-template-columns:{{ contactCols }};align-items:stretch">
     <div style="display:flex;flex-direction:column;justify-content:{{ contactTitleJc }};gap:18px;grid-column:{{ contactSpan }};padding:clamp(20px,2.5vw,32px)">
       <span style="font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#FF3B1F;margin-bottom:{{ contactLabelMb }}">{{ t.contactLabel }}</span>
-      <h2 style="margin:0;font-weight:600;font-size:{{ contactH2 }};line-height:.95;letter-spacing:-.045em;text-wrap:balance">{{ t.contactTitle }}</h2>
+      <h2 style="margin:0 0 0 -.07em;font-weight:600;font-size:{{ contactH2 }};line-height:.95;letter-spacing:-.045em;text-wrap:balance">{{ t.contactTitle }}</h2>
       <sc-if value="{{ contactTextLeft }}" hint-placeholder-val="{{ false }}"><p style="margin:auto 0 0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-.01em;color:#F2F0EE;text-wrap:wrap">{{ t.contactText }}</p></sc-if>
     </div>
     
@@ -396,7 +396,7 @@ const T = {
     status: 'Open to work', loc: 'Новосибирск · GMT+7 · удалённо',
     cvUrl: 'assets/cv-ru.pdf', cvName: 'Сапожников Никита — резюме продуктового дизайнера.pdf',
     aboutLabel: 'Обо мне', h1a: 'Привет, я Никита —', h1b: 'продуктовый дизайнер',
-    about: 'Делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом.',
+    about: 'Делаю перегруженные продукты понятными. 10 лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом. Использую нейросети, чтобы быстрее проверять гипотезы и тратить меньше времени на рутину.',
     tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
     m1v: '−35%', m1l: 'обращений в техподдержку интранет-портала S7 после упрощения логики интерфейса',
     m2v: '×5', m2l: 'рост прибыли Movavi Video Suite и 1‑е место в компании по прибыли с допродаж за 2 года',
@@ -417,7 +417,7 @@ const T = {
     status: 'Open to work', loc: 'Novosibirsk · GMT+7 · remote',
     cvUrl: 'assets/cv-en.pdf', cvName: 'Nikita Sapozhnikov — Product Designer CV.pdf',
     aboutLabel: 'About', h1a: 'Hi, I’m Nikita —', h1b: 'digital product designer',
-    about: 'I make overloaded products feel clear. 10 years in B2C and B2B, from multimedia products to intranet portals and SIEM. Every task goes from research to release, and every decision is backed by metrics, not personal taste.',
+    about: 'I make overloaded products feel clear. 10 years in B2C and B2B, from multimedia products to intranet portals and SIEM. Every task goes from research to release, and every decision is backed by metrics, not personal taste. I use AI to test hypotheses faster and spend less time on routine work.',
     tags: ['B2B', 'B2C', 'Web', 'Android', 'iOS', 'AI'],
     m1v: '−35%', m1l: 'support requests on the S7 intranet portal after simplifying its interaction logic',
     m2v: '×5', m2l: 'profit growth for Movavi Video Suite and #1 in the company for upsell profit within 2 years',
@@ -570,7 +570,7 @@ const CASES = [
       resV: '−35%', resL: 'обращений в техподдержку после упрощения логики интерфейса', resLShort: 'обращений в техподдержку', tags: ['B2B', 'Web', 'Дизайн-система'],
       period: 'Глубинные интервью, юзабилити-тесты, UX/UI, дизайн-системы, data-heavy UI', team: 'Интранет-портал S7',
       company: 'S7 Techlab — ИТ-компания авиахолдинга S7 Group. Внутренний портал — рабочее пространство сотрудников.',
-      myRole: 'Развивал внутренний корпоративный портал и его дизайн-систему: проводил глубинные интервью и юзабилити-тесты, проектировал интерфейсы, собирал и масштабировал компоненты. Ввёл еженедельные ревью макетов с разработкой и аналитикой.',
+      myRole: 'Развивал внутренний корпоративный портал и его дизайн-систему: проводил глубинные интервью и юзабилити-тесты, проектировал интерфейсы, собирал и масштабировал компоненты. Ввёл еженедельные ревью макетов с разработкой и аналитикой. Использовал нейросети, чтобы быстрее генерировать варианты навигации и проверять макеты на консистентность с дизайн-системой.',
       goal: 'Сделать портал понятным для сотрудников: чтобы они быстрее доходили до цели и реже обращались в техподдержку.',
       challenge: 'Портал объединяет больше 100 модулей с большим объёмом данных: таблицы, фильтры, виджеты. Менять его нужно было, не ломая привычные сценарии пользователей, и учитывать ограничения используемой разработчиками библиотеки компонентов.',
       problems_: [
@@ -588,7 +588,7 @@ const CASES = [
       resV: '−35%', resL: 'support requests after simplifying the interaction logic', resLShort: 'support requests', tags: ['B2B', 'Web', 'Design system'],
       period: 'In-depth interviews, usability testing, UX/UI, design systems, data-heavy UI', team: 'S7 intranet portal',
       company: 'S7 Techlab is the IT company of the S7 Group aviation holding. The intranet is the internal workspace for employees.',
-      myRole: 'I evolved the corporate intranet and its design system: ran in-depth interviews and usability tests, designed interfaces, and built and scaled components. I also introduced weekly design reviews with developers and analysts.',
+      myRole: 'I evolved the corporate intranet and its design system: ran in-depth interviews and usability tests, designed interfaces, and built and scaled components. I also introduced weekly design reviews with developers and analysts. I used AI to generate navigation options faster and to check mockups for consistency with the design system.',
       goal: 'Make the portal clear for employees, so they reach their goals faster and contact support less often.',
       challenge: 'The portal combines more than 100 data-heavy modules: tables, filters, widgets. It had to change without breaking users’ familiar workflows, while respecting the limits of the component library the developers used.',
       problems_: [
