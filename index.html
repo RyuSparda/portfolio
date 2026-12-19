@@ -202,8 +202,8 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
 :root{--display:'Jost','Inter',system-ui,sans-serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',var(--mono);--r:16px;--r-sm:10px;--ease:cubic-bezier(.2,.7,.2,1)}
-:root,html[data-theme="light"]{--bg:#FFFFFF;--fg:#141414;--fg2:#2B2B2B;--fg3:#4A4A4A;--muted:#6B6B6B;--dim:#706C68;--surface:#F3F3F1;--surface2:#EBEBE8;--stripe1:#F1EFEB;--stripe2:#EAE7E2;--ln:20,20,20;--bgc:255,255,255;--sfc:243,243,241;--acc-t:#FF3B1F;--cur-a:.55;--cur-l:.2;--hair:#E0E0DD;--shadow:0 10px 30px rgba(20,20,20,.08);color-scheme:light}
-html[data-theme="dark"]{--bg:#0D0D0F;--fg:#F3F1EE;--fg2:#DCD9D4;--fg3:#BFBBB5;--muted:#9C9892;--dim:#8A8680;--surface:#1B1B1F;--surface2:#232328;--stripe1:#18181B;--stripe2:#1D1D21;--ln:255,255,255;--bgc:13,13,15;--sfc:27,27,31;--acc-t:#FF3B1F;--cur-a:.42;--cur-l:.2;--hair:#2E2E33;--shadow:0 10px 30px rgba(0,0,0,.45);color-scheme:dark}
+:root,html[data-theme="light"]{--bg:#FFFFFF;--fg:#141414;--fg2:#2B2B2B;--fg3:#4A4A4A;--muted:#6B6B6B;--dim:#706C68;--surface:#F3F3F1;--surface2:#EBEBE8;--stripe1:#F1EFEB;--stripe2:#EAE7E2;--ln:20,20,20;--bgc:255,255,255;--sfc:243,243,241;--acc-t:#FF3B1F;--cur-a:.55;--cur-l:.07;--hair:#E0E0DD;--shadow:0 10px 30px rgba(20,20,20,.08);color-scheme:light}
+html[data-theme="dark"]{--bg:#0D0D0F;--fg:#F3F1EE;--fg2:#DCD9D4;--fg3:#BFBBB5;--muted:#9C9892;--dim:#8A8680;--surface:#1B1B1F;--surface2:#232328;--stripe1:#18181B;--stripe2:#1D1D21;--ln:255,255,255;--bgc:13,13,15;--sfc:27,27,31;--acc-t:#FF3B1F;--cur-a:.42;--cur-l:.12;--hair:#2E2E33;--shadow:0 10px 30px rgba(0,0,0,.45);color-scheme:dark}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);transition:background-color .3s,color .3s;font-family:var(--sans);-webkit-font-smoothing:antialiased}
 *{box-sizing:border-box}
@@ -228,7 +228,7 @@ h3{font-family:var(--display);font-weight:400!important}
 .ns-hit{position:relative}
 @media (hover: hover) and (pointer: fine){.ns-hit:hover .ns-up{transform:translateY(-3px)}}
 .ns-hit::after{content:'';position:absolute;inset:-14px -12px}
-@media (hover: hover) and (pointer: fine){.ns-btn:hover .ns-acc{color:inherit!important}} @media (hover: hover) and (pointer: fine){.ns-top:hover{color:var(--fg)!important}} @media (color-gamut: p3) and (min-resolution: 2dppx){:root,html[data-theme="light"],html[data-theme="dark"]{--cur-a:.42;--cur-l:.12}} @media (prefers-contrast: more){:root,html[data-theme="light"],html[data-theme="dark"]{--cur-a:.75;--cur-l:.35}} html.ns-ondark [data-ns-cur]:not([data-ns-line]){color:rgba(255,255,255,.9)!important;border-color:rgba(255,255,255,.85)!important} html.ns-ondark [data-ns-cur] span{border-color:rgba(255,255,255,.85)!important} html.ns-onlight [data-ns-cur]:not([data-ns-line]){color:rgba(20,20,20,.6)!important;border-color:rgba(20,20,20,.55)!important} html.ns-onlight [data-ns-cur] span{border-color:rgba(20,20,20,.55)!important} [data-t="iOS"]{text-transform:none!important} @media (hover: hover) and (pointer: fine){header [role=group] button[aria-pressed="false"]:hover{color:var(--fg)!important;background:rgba(var(--ln),.07)!important}} @media (hover: hover) and (pointer: fine){.ns-top:hover .ns-up{color:inherit!important}}
+@media (hover: hover) and (pointer: fine){.ns-btn:hover .ns-acc{color:inherit!important}} @media (hover: hover) and (pointer: fine){.ns-top:hover{color:var(--fg)!important}} @media (color-gamut: p3) and (min-resolution: 2dppx){:root,html[data-theme="light"]{--cur-a:.42;--cur-l:.06}html[data-theme="dark"]{--cur-a:.42;--cur-l:.1}} @media (prefers-contrast: more){:root,html[data-theme="light"],html[data-theme="dark"]{--cur-a:.75;--cur-l:.35}} html.ns-ondark [data-ns-cur]:not([data-ns-line]){color:rgba(255,255,255,.9)!important;border-color:rgba(255,255,255,.85)!important} html.ns-ondark [data-ns-cur] span{border-color:rgba(255,255,255,.85)!important} html.ns-onlight [data-ns-cur]:not([data-ns-line]){color:rgba(20,20,20,.6)!important;border-color:rgba(20,20,20,.55)!important} html.ns-onlight [data-ns-cur] span{border-color:rgba(20,20,20,.55)!important} [data-t="iOS"]{text-transform:none!important} @media (hover: hover) and (pointer: fine){header [role=group] button[aria-pressed="false"]:hover{color:var(--fg)!important;background:rgba(var(--ln),.07)!important}} @media (hover: hover) and (pointer: fine){.ns-top:hover .ns-up{color:inherit!important}}
 .ns-btn .ns-arr{display:inline-block;transition:transform .3s var(--ease)}
 @media (hover: hover) and (pointer: fine){.ns-btn:hover .ns-arr{transform:translateX(4px)}}
 @media (hover: hover) and (pointer: fine){article[data-cursor]:hover .ns-arr{transform:translateX(4px)}}
@@ -993,7 +993,7 @@ function nsCursor(sq, frame, label, xy, lines) {
       let lab = isCard ? card.getAttribute('data-cursor') : (hotEl.getAttribute('aria-label') || hotEl.textContent || '');
       lab = String(lab).replace(/[←→↑↓↗⤢✕]/g, '').replace(/\s+/g, ' ').trim();
       label.textContent = lab; frame.style.opacity = 1; label.style.opacity = lab ? 1 : 0; xy.style.opacity = 0; sq.style.opacity = 0;
-      lines.forEach(n => { n.style.opacity = .35; });
+      lines.forEach(n => { n.style.opacity = 1; });
     } else {
       target = null; frame.style.opacity = 0; label.style.opacity = 0; xy.style.opacity = 1; sq.style.opacity = 1;
       lines.forEach(n => { n.style.opacity = 1; });
