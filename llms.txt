@@ -1,0 +1,299 @@
+# Никита Сапожников / Nikita Sapozhnikov — Senior Product Designer
+
+> Портфолио продуктового дизайнера: 10+ лет в B2C и B2B, интранет-порталы, SIEM, мультимедийные продукты. Новосибирск, GMT+7, открыт к удалённой работе. / Product designer portfolio: 10+ years in B2C and B2B. Novosibirsk, GMT+7, open to remote work.
+
+Сайт: https://nikitasapozhnikov.com/
+
+## Русская версия
+
+**Привет, я Никита — продуктовый дизайнер**
+
+Никита Сапожников · Senior Product Designer · Новосибирск · GMT+7 · удалённо
+
+### Обо мне
+
+10+ лет в B2C и B2B: от мультимедийных продуктов до интранет-порталов и SIEM. Делаю перегруженные продукты понятными. Веду задачу от исследования до релиза и проверяю решения метриками, а не вкусом. Используя нейросети, быстрее проверяю гипотезы и трачу меньше времени на рутину.
+
+- −35% обращений в техподдержку интранет-портала S7 после упрощения логики интерфейса
+- ×5 рост прибыли Movavi Video Suite и 1-е место в компании по прибыли с допродаж за 2 года
+
+### Избранные кейсы
+
+Четыре проекта из разных индустрий. Откройте карточку — внутри задача, решение и результат в цифрах.
+
+#### Интранет-портал S7: 100+ модулей для 10 000+ сотрудников
+
+- Авиация · апр 2023 — окт 2026 · B2B, Web, Дизайн-система
+- Роль: Продуктовый дизайнер (Senior)
+- Задача: S7 Techlab развивает внутренний корпоративный портал авиахолдинга S7 Group. Нужно было сделать портал из 100+ модулей понятным для 10 000+ сотрудников и масштабировать его дизайн-систему.
+- Результаты: −35% обращений в техподдержку после упрощения логики интерфейса
+- Навыки: Глубинные интервью, юзабилити-тесты, UX/UI, дизайн-системы, data-heavy UI
+
+О компании: S7 Techlab — ИТ-компания авиахолдинга S7 Group. Внутренний портал — рабочее пространство сотрудников.
+
+Моя роль: Развивал внутренний корпоративный портал и его дизайн-систему: проводил глубинные интервью и юзабилити-тесты, проектировал интерфейсы, собирал и масштабировал компоненты. Ввёл еженедельные ревью макетов с разработкой и аналитикой. Использовал нейросети, чтобы быстрее генерировать варианты навигации и проверять макеты на консистентность с дизайн-системой.
+
+Цель: Сделать портал понятным для сотрудников: чтобы они быстрее доходили до цели и реже обращались в техподдержку.
+
+Персональный челлендж: Портал объединяет больше 100 модулей с большим объёмом данных: таблицы, фильтры, виджеты. Менять его нужно было, не ломая привычные сценарии пользователей, и учитывать ограничения используемой разработчиками библиотеки компонентов.
+
+Проблемы:
+- Сотрудники не доходили до цели. По итогам глубинных интервью спроектировал новый интерфейс портала: доля сотрудников, дошедших до целевого действия, выросла на 20%.
+- Запутанная навигация. Перестроил навигацию после юзабилити-тестов: время на типовые задачи сократилось на 25%.
+- Нагрузка на техподдержку. Упростил логику интерфейса: обращений в техподдержку на 35% меньше — сравнивал 3 месяца до и после релиза.
+- Скорость проектирования. Собрал и масштабировал дизайн-систему из 40+ компонентов: новые экраны проектируются в 3 раза быстрее. Еженедельные ревью с разработкой и аналитикой почти убрали правки после передачи макетов в разработку.
+
+Результаты: +20% сотрудников доходят до целевого действия после редизайна по итогам глубинных интервью. −25% времени на типовые задачи после перестройки навигации. −35% обращений в техподдержку после упрощения логики интерфейса. Дизайн-система из 40+ компонентов: новые экраны проектируются в 3 раза быстрее.
+
+- −35% — обращений в техподдержку
+- +20% — сотрудников доходят до целевого действия
+- ×3 — быстрее проектирование на дизайн-системе
+
+#### Movavi Video Suite: платформа для создания мультимедиа-контента
+
+- Мультимедиа · июл 2017 — окт 2021 · B2C, Desktop, Android
+- Роль: Продуктовый дизайнер, Middle → Senior
+- Задача: Movavi разрабатывает приложения для обработки мультимедиа. Требовалось собрать платформу для создания мультимедиа-контента в одном пространстве.
+- Результаты: ×5 рост прибыли продукта и 1-е место в компании по прибыли с допродаж
+- Навыки: UX/UI, прототипирование, исследования, кастдев
+
+О компании: Movavi (в России с сентября 2024 года работает под брендом «Мовавика») — это международная ИТ-компания, которая разрабатывает программное обеспечение для обработки фото, видео, звука и записи экрана.
+
+Моя роль: Занимался созданием от концепции до реализации продуктов под несколько платформ (Windows, MacOS, Android). В мои обязанности входили UX/UI-дизайн, исследования, пользовательское тестирование и работа с метриками. Я тесно сотрудничал с арт-директором по вопросам концепции бренда и работал с веб-дизайнером над разработкой вебвьюшного интерфейса.
+
+Цель: Сделать из бандла с приложениями Movavi полноценный продукт — платформу, позволяющую решать все мультимедиа задачи пользователя в одном пространстве с помощью приложений Movavi; и увеличить прибыль компании.
+
+Персональный челлендж: Я пришёл в проект из веб-дизайна, а здесь нужно было с нуля собрать новый десктопный продукт. За первые месяцы освоил продуктовый подход, дизайн-системы, Scrum, десктопную разработку и кастдев — и сразу применял их в работе над Video Suite.
+
+Проблемы:
+- Высокие ожидания руководства. На продукт делали большую ставку. Я презентовал идеи и макеты топ-менеджменту и защищал дизайн-решения на плановых созвонах.
+- Расширяющийся ассортимент услуг. Постоянно растущий ассортимент услуг компании требовал разработки гибкой системы, которая позволяла бы добавлять новые услуги и товары без минорных апдейтов приложения. Работая вместе с веб-дизайнером мы пришли к использованию WebView компонента, с помощью которого получилось незамедлительно отображать обновляемый контент внутри программы (каталог программ, магазин эффектов, онлайн-курсы и так далее).
+- Внезапный ребрендинг. В середине работы над продуктом начался ребрендинг компании. Это привело к разработке новой дизайн-системы совместно с другими дизайнерами для всех продуктов компании. Регулярные синхи с дизайнерами и ревью результатов друг друга позволили реализовать ДС и обновить интерфейс Video Suite, уложившись в сроки.
+- Какие продукты рекомендовать. Блок «Рекомендуем» в лаунчере показывал список самых продаваемых программ. Я предположил, что рекомендации по сценарию пользователя сработают лучше: записал экран — предложить видеоредактор, конвертировал видео — предложить пакет эффектов. Проверили гипотезу A/B-тестом: общий список против рекомендаций по последнему действию. Смотрели на CTR блока и конверсию в покупку дополнительного продукта. Сценарные рекомендации конвертировали лучше и стали основным вариантом блока.
+
+Результаты: Video Suite стал точкой входа во все продукты Movavi: пользователь приходил за одной задачей, а в интерфейсе видел программы, эффекты, онлайн-курсы и продукты партнёров для соседних задач. Каталог и магазин мы вынесли в WebView, поэтому новые предложения появлялись без обновления приложения. Гипотезы о допродажах я проверял A/B-тестами — например, рекомендации по сценарию пользователя в блоке «Рекомендуем». За 2 года прибыль продукта выросла в 5 раз: Video Suite стал №2 в компании по прибыли с продаж и №1 по допродажам доп. контента. Перестроил интерфейс под реальные сценарии работы с мультимедиа — ретеншн вырос на 20%. Разработал визуальный стиль компании и дизайн-системы продуктов.
+
+- ×5 — рост прибыли Movavi Video Suite
+- №1 — в компании по прибыли с допродаж
+- +20% — ретеншн после обновления интерфейса
+
+> Мы с Никитой вместе работали над Movavi Video Suite в течении 4 лет, с обсуждения первого концепта. За это время бывали и форс-мажоры, но Никита всегда сохранял спокойствие, что положительно сказывалось на всей команде. Критику он принимал без обид и уже через неделю приносил исправленные макеты, поэтому Suite быстро становился удобнее для пользователей, что сказалось на ретеншне и росте прибыли. Если Никита взялся за задачу, она будет выполнена. — Денис Рублевский, Head of Desktop Product Managers Movavi
+
+https://www.movavi.com/
+
+#### Агата SIEM: мониторинг сети и рабочих станций
+
+- Кибербезопасность · с ноября 2021 · B2B, SIEM, Инфобез
+- Роль: Продуктовый дизайнер, частично продакт-менеджер
+- Задача: Aurum Tech создаёт решения для информационной безопасности. Нужна была современная SIEM-система, которая помогает предотвращать кибератаки и защищать бизнес клиентов.
+- Результаты: SUS 78 по итогам юзабилити-тестов
+- Навыки: UX/UI, прототипирование, исследования, продакт-менеджмент
+
+О компании: Aurum Tech — стартап, разрабатывающий передовые решения для обеспечения информационной безопасности. Главная цель — создать современную систему управления событиями безопасности (SIEM), которая поможет предотвратить кибератаки и обеспечить надёжную защиту клиентского бизнеса.
+
+Моя роль: Создал с нуля, от концепции до реализации, SIEM-систему для мониторинга сети и рабочих станций. Вместе с основателем формировал продуктовую стратегию, а также отвечал за исследования пользователей, UX/UI-дизайн, тексты интерфейса и дизайн-систему для разработки.
+
+Цель: Собрать сложную SIEM, обеспечив простым интерфейсом.
+
+Персональный челлендж: Поскольку у нас не было продакт-менеджеров, мне пришлось взять на себя ответственность не только за дизайн, но и за продуктовую стратегию и исследования пользователей.
+
+Проблемы:
+- Огромный объём данных. SIEM собирает огромный пул событий из разных источников. Если показать всё, пользователь утонет в информационном шуме. Я определил, какие события агрегировать на верхнем уровне, а какие уводить в детализацию (drill-down), чтобы поток событий не превращался в шум и важное не терялось при группировке.
+- Плотность выводимых данных. «Безопасники» любят таблицы с десятками колонок, горячие клавиши и высокую плотность информации. Это конфликтует с целью простого интерфейса. Я разрешил этот конфликт через настраиваемые колонки и группировку данных в виджеты.
+- Alert fatigue (усталость от алертов). Большая часть уведомлений оказываются безвредными. Если интерфейс одинаково громко кричит о каждом алерте, пользователь начинает их игнорировать, и однажды пропускает реальный инцидент. Я выявил этот риск заранее и заложил в интерфейс иерархию критичности, контекст срабатывания (почему сработал алерт и что с ним связано) и быстрые действия.
+
+Результаты: 9 из 10 сценариев пройдены без подсказок: участники тестов сами находили инцидент, понимали его причину и закрывали алерт. SUS 78 по итогам юзабилити-тестов. Основная работа шла с ноября 2021 по июнь 2022 года, затем продукт постепенно развивался до 2026 года. Релиз мы ожидаем в 2027 году.
+
+- 0 → 1 — продукт с нуля: от концепции до реализации
+- SUS 78 — по итогам юзабилити-тестов
+- 9 из 10 — сценариев пройдены на тестах без подсказок
+
+https://aurum-tech.ru/
+
+#### Globus: мобильное приложение программы лояльности
+
+- Ритейл · апр 2022 — июн 2022 · B2E, iOS, Android
+- Роль: Продуктовый дизайнер
+- Задача: Требовалось с нуля разработать мобильное приложение с персональными скидками и акциями для сотрудников компании
+- Результаты: 90% респондентов прошли ключевой сценарий, SUS 80
+- Навыки: UX/UI, прототипирование, исследования, тестирование пользователей
+
+О компании: Компания разрабатывает цифровые инструменты, которые позволяют снизить операционные расходы, увеличить прибыль и повысить эффективность работы клиентов
+
+Моя роль: Я был ведущим дизайнером продукта, исследователем, и редактором. В мои обязанности входили разработка пользовательского интерфейса, редактирование текста, исследования и тестирование на пользователях. Я тесно коммуницировал с продакт-менеджером и разработчиком для прозрачности и соблюдения бюджета и сроков.
+
+Цель: Разработка с нуля мобильного приложения с персональными скидками и акциями для пользования сотрудниками компании.
+
+Персональный челлендж: Будучи дизайнером веб- и десктоп-продуктов, потребовалось в сжатые сроки освоить Android/IOS гайдлайны и поработать над мобильным приложением, учитывая опыт взаимодействия мобильных пользователей.
+
+Проблемы:
+- Сжатые сроки. У нас было всего 3 месяца на исследование, создание прототипа и тестирование. Чтобы уложиться в сжатые сроки, я помог составить подробную роадмапу, разделить задачи на спринты и запланировал частые синхи с продукт-менеджером и разработчиком. Это позволило нам уложиться в сроки реализации проекта.
+
+Результаты: 90% — доля участников, которые без подсказок нашли акцию, добавили её и показали карту на кассе. SUS 80 по итогам юзабилити-тестов. Несмотря на кратчайшие сроки проект был завершён в срок.
+
+- 3 мес. — на исследование, прототип и тестирование
+- 90% — участников прошли ключевой сценарий без подсказок
+- 0 → 1 — мобильное приложение с нуля
+
+### Шоты и концепты
+
+Визуальные эксперименты и концепты мобильных продуктов. Нажмите на шот, чтобы открыть его на весь экран.
+
+- **Здоровье и питание за день**: Концепт приложения для здоровья: сводка дня с шагами, пульсом, сном и весом, дневник калорий по приёмам пищи и быстрый поиск продуктов со сканером штрихкода. Каждая метрика — отдельная карточка с понятным статусом вместо сырых цифр, а баланс белков, жиров и углеводов виден сразу при добавлении еды
+- **Полёт без тревоги**: Концепт приложения пассажира: посадочный талон с рейсом, местом и QR на одном экране, а в воздухе — скорость, высота, крен и турбулентность простым языком
+- **Курс валют без лишнего шума**: Концепт приложения курсов валют: курсы ЦБ и банков списком с поиском, а на экране валюты — график динамики за любой период и лучшие цены покупки и продажи
+
+### Контакты
+
+Есть продуктовая задача? Отвечаю в Telegram в течение дня. Полный опыт и стек — в резюме.
+
+- Telegram: https://t.me/RyuSparda
+- Скачать резюме: https://nikitasapozhnikov.com/assets/cv-ru.pdf
+
+
+## English version
+
+**Hi, I’m Nikita — a digital product designer**
+
+Nikita Sapozhnikov · Senior Product Designer · Novosibirsk · GMT+7 · remote
+
+### About
+
+10+ years in B2C and B2B, from multimedia products to intranet portals and SIEM. I make overloaded products feel clear. Every task goes from research to release, and every decision is backed by metrics, not personal taste. With AI, I test hypotheses faster and spend less time on routine work.
+
+- −35% support requests on the S7 intranet portal after simplifying its interaction logic
+- ×5 profit growth for Movavi Video Suite and #1 in the company for upsell profit within 2 years
+
+### Selected cases
+
+Four projects from four different industries. Open a card to see the problem, the solution and the measurable results.
+
+#### S7 intranet portal: 100+ modules for 10,000+ employees
+
+- Aviation · Apr 2023 — Oct 2026 · B2B, Web, Design system
+- Role: Senior Product Designer
+- Task: S7 Techlab develops the corporate intranet of the S7 Group aviation holding. The goal was to make a portal of 100+ modules clear for 10,000+ employees and scale its design system.
+- Results: −35% support requests after simplifying the interaction logic
+- Skills: In-depth interviews, usability testing, UX/UI, design systems, data-heavy UI
+
+About the company: S7 Techlab is the IT company of the S7 Group aviation holding. The intranet is the internal workspace for employees.
+
+My role: I evolved the corporate intranet and its design system: ran in-depth interviews and usability tests, designed interfaces, and built and scaled components. I also introduced weekly design reviews with developers and analysts. I used AI to generate navigation options faster and to check mockups for consistency with the design system.
+
+Goal: Make the portal clear for employees, so they reach their goals faster and contact support less often.
+
+Personal challenge: The portal combines more than 100 data-heavy modules: tables, filters, widgets. It had to change without breaking users’ familiar workflows, while respecting the limits of the component library the developers used.
+
+Problems:
+- Employees didn’t reach their goals. Based on in-depth interviews, I redesigned the portal: the share of employees reaching the target action grew by 20%.
+- Confusing navigation. I rebuilt navigation after usability tests: time on typical tasks went down 25%.
+- Support load. I simplified the interaction logic: support requests dropped by 35%, comparing 3 months before and after release.
+- Design speed. I built and scaled a design system of 40+ components: new screens are designed 3× faster. Weekly reviews with developers and analysts almost eliminated post-handoff fixes.
+
+Results: +20% of employees reach the target action after the redesign based on in-depth interviews. −25% time on typical tasks after the navigation rebuild. −35% support requests after simplifying the interaction logic. A design system of 40+ components: new screens are designed 3× faster.
+
+- −35% — support requests
+- +20% — employees reach the target action
+- ×3 — faster screen design with the design system
+
+#### Movavi Video Suite: a platform for multimedia content creation
+
+- Multimedia · Jul 2017 — Oct 2021 · B2C, Desktop, Android
+- Role: Product Designer, Middle → Senior
+- Task: Movavi builds multimedia editing apps. The goal was to create a platform for producing multimedia content in one place.
+- Results: ×5 growth in product profit and #1 in the company for upsell profit
+- Skills: UX/UI, prototyping, research, customer development
+
+About the company: Movavi (operating in Russia as Movavika since September 2024) is an international software company that builds apps for photo, video and audio editing, as well as screen recording.
+
+My role: I took products from concept to implementation across several platforms (Windows, macOS and Android). My responsibilities included UX/UI design, research, user testing and working with metrics. I worked closely with the art director on the brand concept and with a web designer on the WebView-based interface.
+
+Goal: Turn a bundle of Movavi apps into a complete product — a platform where users can handle all their multimedia tasks in one place with Movavi apps — and grow company profit.
+
+Personal challenge: I came to the project from web design, and the task was to build a new desktop product from scratch. In the first months I mastered the product approach, design systems, Scrum, desktop development and customer development, and applied them straight away to Video Suite.
+
+Problems:
+- High expectations from leadership. The company placed a big bet on the product. I presented ideas and mockups to senior executives and defended design decisions in scheduled calls.
+- A growing range of services. The company’s constantly expanding catalog called for a flexible system that could add new services and products without shipping minor app updates. Working with a web designer, we settled on a WebView component, which let us instantly display updated content inside the app (the app catalog, effects store, online courses and more).
+- Sudden rebranding. Midway through the project, the company began a rebrand. Together with other designers, I built a new design system for all of the company’s products. Regular syncs and peer reviews let us ship the design system and update the Video Suite interface on schedule.
+- What to recommend. The “Recommended” block in the launcher showed a list of best-selling apps. My hypothesis was that recommendations based on the user’s scenario would work better: recorded the screen — suggest the video editor; converted a video — suggest an effects pack. We ran an A/B test: the generic list versus recommendations based on the last action, tracking the block’s CTR and conversion to an add-on purchase. Scenario-based recommendations converted better and became the default for the block.
+
+Results: Video Suite became the entry point to all Movavi products: users came for one task and found apps, effects, online courses and partner products for related tasks right in the interface. We moved the catalog and store into WebView, so new offers appeared without an app update. I validated upsell hypotheses with A/B tests, such as scenario-based recommendations in the “Recommended” block. Within 2 years product profit grew fivefold: Video Suite became #2 in the company for sales profit and #1 for upsell of add-on content. Rebuilt the interface around real multimedia workflows — retention up 20%. Designed the company’s visual style and the product design systems.
+
+- ×5 — Movavi Video Suite profit growth
+- #1 — in the company for upsell profit
+- +20% — retention after the interface redesign
+
+> Nikita and I worked together on Movavi Video Suite for four years, starting with the very first concept discussions. We had our share of emergencies, but Nikita always stayed calm, and that had a positive effect on the whole team. He took criticism in stride and came back with revised mockups within a week, so Video Suite quickly became easier to use, which showed in retention and profit growth. If Nikita takes on a task, it gets done. — Denis Rublevsky, Head of Desktop Product Managers, Movavi
+
+https://www.movavi.com/
+
+#### Agata SIEM: network and endpoint monitoring
+
+- Cybersecurity · Since Nov 2021 · B2B, SIEM, Security
+- Role: Product Designer, partly Product Manager
+- Task: Aurum Tech builds information security products. The goal was to create a modern SIEM system that helps prevent cyberattacks and protects client businesses.
+- Results: SUS 78 in usability testing
+- Skills: UX/UI, prototyping, research, product management
+
+About the company: Aurum Tech is a startup that builds advanced information security solutions. Its main goal is to create a modern security information and event management (SIEM) system that helps prevent cyberattacks and reliably protects client businesses.
+
+My role: I built a SIEM system for network and endpoint monitoring from scratch, from concept to implementation. I shaped the product strategy with the founder and owned user research, UX/UI design, interface copy and the developer-facing design system.
+
+Goal: Build a complex SIEM with a simple, approachable interface.
+
+Personal challenge: We had no product managers, so I took ownership not only of design but also of product strategy and user research.
+
+Problems:
+- Huge data volume. A SIEM collects a massive stream of events from many sources. Show everything, and users drown in noise. I defined which events to aggregate at the top level and which to move into drill-down, so the event stream doesn’t turn into noise and nothing important gets lost in grouping.
+- Data density. Security specialists love tables with dozens of columns, hotkeys and dense information. That conflicts with the goal of a simple interface. I resolved it with configurable columns and data grouped into widgets.
+- Alert fatigue. Most alerts turn out to be harmless. If the interface shouts equally loudly about every alert, users start ignoring them and eventually miss a real incident. I identified this risk early and built in a severity hierarchy, alert context (why it fired and what it relates to) and quick actions.
+
+Results: 9 out of 10 scenarios completed without hints: test participants found the incident, understood its cause and closed the alert on their own. A SUS score of 78 in usability testing. The main phase ran from November 2021 to June 2022, and the product kept evolving gradually through 2026. We expect the release in 2027.
+
+- 0 → 1 — product from scratch: concept to implementation
+- SUS 78 — in usability testing
+- 9 of 10 — test scenarios completed without hints
+
+https://aurum-tech.ru/
+
+#### Globus: loyalty program mobile app
+
+- Retail · Apr 2022 — Jun 2022 · B2E, iOS, Android
+- Role: Product Designer
+- Task: The goal was to build a mobile app from scratch that offers employees personalized discounts and promotions
+- Results: 90% of respondents completed the key scenario, SUS 80
+- Skills: UX/UI, prototyping, research, user testing
+
+About the company: The company builds digital tools that help clients cut operating costs, grow profits and work more efficiently
+
+My role: I was the lead product designer, researcher and editor. My responsibilities included UI design, copy editing, research and user testing. I worked closely with the product manager and the developer to keep the work transparent, on budget and on schedule.
+
+Goal: Build a mobile app from scratch that offers company employees personalized discounts and promotions.
+
+Personal challenge: Coming from web and desktop products, I had to master the Android and iOS guidelines on a tight schedule and design a mobile app around how people actually use their phones.
+
+Problems:
+- Tight deadlines. We had only three months for research, prototyping and testing. To meet the deadline, I helped build a detailed roadmap, split the work into sprints and scheduled frequent syncs with the product manager and the developer. This let us deliver the project on time.
+
+Results: 90% of participants found an offer, added it and showed their card at checkout without hints. A SUS score of 80 in usability testing. Despite the extremely tight timeline, we delivered the project on schedule.
+
+- 3 mo. — for research, prototyping and testing
+- 90% — of participants completed the key flow without hints
+- 0 → 1 — mobile app from scratch
+
+### Shots and concepts
+
+Visual experiments and mobile product concepts. Click a shot to view it full screen.
+
+- **Your whole day of health and nutrition**: A health app concept with a daily summary of steps, heart rate, sleep and weight, a meal-by-meal calorie log, and quick food search with a barcode scanner. Each metric gets its own card with a clear status instead of raw numbers, and the protein, fat and carb balance updates right as you add food
+- **A flight without anxiety**: A passenger app concept: a boarding pass with your flight, seat and QR code on one screen, plus in-flight speed, altitude, bank angle and turbulence explained in plain language
+- **Exchange rates without the noise**: A currency exchange app concept with central bank and commercial bank rates in a searchable list. Each currency screen shows a chart for any period and the best buy and sell rates
+
+### Contact
+
+Have a product challenge? I usually reply to email within a day. My full experience and skill set are in my CV.
+
+- Telegram: https://t.me/RyuSparda
+- Download CV: https://nikitasapozhnikov.com/assets/cv-en.pdf
+
